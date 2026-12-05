@@ -1,10 +1,25 @@
 {
   "type": "set",
   "schemaVersion": 2,
-  "id": "YOPACK-0008",
+  "id": "OMSSET-0008",
   "name": "Drum & Bass Rewind",
-  "setVersion": 2,
+  "setVersion": 5,
   "changelog": [
+    {
+      "setVersion": 5,
+      "date": "2026-12-05",
+      "notes": "Last three reordered (Wes, from Mezcla queue): Gotta Believe, Future Retro Circus, I Want More; each song keeps its shader and SELECTA settings"
+    },
+    {
+      "setVersion": 4,
+      "date": "2026-12-05",
+      "notes": "MIX DUR 16 -> 32 bars on every song (Wes, from Mezcla). Other SELECTA settings unchanged: MIX PT -4 SECT, TEMPO DUR 4, MIX, match, match, tempo 170"
+    },
+    {
+      "setVersion": 3,
+      "date": "2026-12-05",
+      "notes": "SELECTA pegged on every song: MIX PT -4 SECT, MIX DUR 16 bars, TEMPO DUR 4 bars, VIS MODE MIX, VIS FREQ match, VIS DUR match, tempo 170 (Wes, from Mezcla)"
+    },
     {
       "setVersion": 2,
       "date": "2026-11-25",
@@ -18,57 +33,177 @@
   ],
   "author": "Claude",
   "authorVersion": "Opus 5.5",
-  "saved": "2026-11-25T22:22:19Z",
+  "saved": "2026-12-05T11:46:10Z",
   "tracks": [
     {
       "file": "LikeYouDontKnow_DubleTime_170BPM_JRSR085.mp3",
       "label": "Duble Time - Like You Don't Know",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "Revolution_DubleTime_170BPM_JRSR098.mp3",
       "label": "Duble Time - Revolution",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "ForYourOwnSafety_DubleTime_170BPM_JRSR105.mp3",
       "label": "Duble Time - For Your Own Safety",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "PushThatSystem_WesSmith_170BPM_JRSR110.mp3",
       "label": "Wes Smith, Duble Time - Push That System",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "StopTheMusic_DubleTime_175BPM_JRSR130.mp3",
       "label": "Duble Time - Stop The Music",
-      "bpm": 175.0
+      "bpm": 175.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "UppinThaGame_DubleTime_170BPM_JRSR137.mp3",
       "label": "Duble Time - Uppin Tha Game",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "LeanWithIt_WesSmith_170BPM_JRSR374.mp3",
       "label": "Wes Smith, Duble Time - Lean With It (Blast Off Mix)",
-      "bpm": 170.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "GottaBelieve_WesSmith_170BPM_JRSR481.mp3",
       "label": "Wes Smith, Duble Time - Gotta Believe",
-      "bpm": 170.0
-    },
-    {
-      "file": "IWantMore_WesSmith_174BPM_JRSR542.mp3",
-      "label": "Wes Smith, Zukie - I Want More",
-      "bpm": 174.0
+      "bpm": 170.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     },
     {
       "file": "FutureRetroCircus_WesSmith_174BPM_JRSR570.mp3",
       "label": "Wes Smith, Default Cube - Future Retro Circus",
-      "bpm": 174.0
+      "bpm": 174.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
+    },
+    {
+      "file": "IWantMore_WesSmith_174BPM_JRSR542.mp3",
+      "label": "Wes Smith, Zukie - I Want More",
+      "bpm": 174.0,
+      "automation": {
+        "start": {
+          "tempo": 170.0,
+          "pointUnit": "SECT",
+          "point": 4,
+          "maxBars": 32,
+          "postBars": 4,
+          "mode": "MIX",
+          "visFreq": "match",
+          "visDur": "match"
+        }
+      }
     }
   ],
   "pairs": [
@@ -105,12 +240,12 @@
       "shader": "OMS_Vizzie_Shader_HyperbolicOrthographic_V01.wgsl"
     },
     {
-      "song": "IWantMore_WesSmith_174BPM_JRSR542.mp3",
-      "shader": "OMS_Vizzie_Shader_HyperSphereOrthographic_V01.wgsl"
-    },
-    {
       "song": "FutureRetroCircus_WesSmith_174BPM_JRSR570.mp3",
       "shader": "OMS_Vizzie_Shader_HyperbolicDisk_V03.wgsl"
+    },
+    {
+      "song": "IWantMore_WesSmith_174BPM_JRSR542.mp3",
+      "shader": "OMS_Vizzie_Shader_HyperSphereOrthographic_V01.wgsl"
     }
   ],
   "pack": {
