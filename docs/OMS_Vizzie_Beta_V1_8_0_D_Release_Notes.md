@@ -1,13 +1,36 @@
-# OMS Vizzie app [Beta V1.7.0] Release Notes
+# OMS Vizzie app [Beta V1.8.0] Release Notes
 
-**Run date:** 2026-11-26  
-**Current Unix Epoch:** 1795695763  
+**Run date:** 2026-12-06  
+**Current Unix Epoch:** 1796594169  
 **Document purpose:** User enhancements since V0.2.18c, newest first.  
-**Filename:** OMS_Vizzie_Beta_V1_7_0_D_Release_Notes.md  
+**Filename:** OMS_Vizzie_Beta_V1_8_0_D_Release_Notes.md  
 
 ## About this document
 
-Vizzie Beta V1.7.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+
+---
+
+## V1.8.0
+
+- **The QUEUE.** Drag songs and visuals onto QUEUE to build a list as you go. A song brings its paired visual, and a whole set drops in at once. It plays, mixes, records and saves like any set.
+- **The LIBRARY works the way you expect.** Drag rows to put them in your own order, in any view. Shift-click or Cmd-click to pick several and drag them together. Swipe left on a row to delete it, or right-click (press and hold on touch) for its menu: Load, Add to QUEUE, Remove. SETS sorts by name or track count.
+- **Add folder.** Pick a whole folder, subfolders and all, beside add files (on a computer).
+- **Save what you see.** The save button writes exactly the songs on screen, in that order, with their pairs and mix settings. Files are named by the set's name, the date and a time stamp, so nothing is ever overwritten.
+- **AUTO MIX is on from the start.** MIX PT now counts back from the song's end by section, segment or phrase; MIX DUR is the whole mix. The numbers sit beside the knobs, and the mix zone shows as a soft tint on the waveform.
+- **Sets carry their knobs.** A set sets the SELECTA knobs for each mix, and saving writes them back.
+- **Full screen by pinch.** Pinch out on the picture to fill the screen, any shape, no bands; pinch in or tap to come back.
+- **Pocket Rave is PLAY.** On a phone or a small window you get PLAY's own controls: the transport, the full LIBRARY and all twelve Music Understanding lanes. MUSIC UNDERSTANDING can expand up over the LIBRARY.
+- **The full app when it fits.** The page switches to Pocket Rave only when the window is too small for it, and never shows a black picture.
+- **Rename and the banner.** Double-click or press and hold the artist name or the tagline to change it. The new banner button turns the tagline on and off, and it now flies left to right.
+- **The piano roll's playhead** travels across the whole song by default; the playhead button switches to the fixed middle.
+- **Song and session counters.** GLOBAL shows the session's position and time; the song's sit after LOOP.
+- **REC records the whole mix,** every song after a handover included, keeps long takes safe in the browser and names each file with the build and a time stamp.
+- **Everything plays once and stops,** unless LOOP is on. A song loaded with nothing playing plays at its own tempo.
+- **Download a whole pack** from the website: songs, analyses, covers and visuals in one zip that drops straight back in.
+- **Chippy is the demo.** With nothing loaded, Vizzie plays Chippy's tune, and every lane follows it.
+- A new no-art cover: the Yobot Squint on Barbie Pink.
+- The safety limiter now keeps peaks under 0 dB between samples too.
 
 ---
 

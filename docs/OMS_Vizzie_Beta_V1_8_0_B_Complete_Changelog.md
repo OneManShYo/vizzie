@@ -1,15 +1,67 @@
-# OMS Vizzie app [Beta V1.7.0] Complete Changelog
+# OMS Vizzie app [Beta V1.8.0] Complete Changelog
 
-**Run date:** 2026-11-26  
-**Current Unix Epoch:** 1795695763  
+**Run date:** 2026-12-06  
+**Current Unix Epoch:** 1796594169  
 **Document purpose:** The readable version of the PM backlog: the BLOGs each release packaged, grouped by release, newest first, with the builds that carried them.  
-**Filename:** OMS_Vizzie_Beta_V1_7_0_B_Complete_Changelog.md  
+**Filename:** OMS_Vizzie_Beta_V1_8_0_B_Complete_Changelog.md  
 
 ## About this document
 
-Vizzie Beta V1.7.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
 
 Versions are major.minor.iteration; a full package rolls the minor, and the iteration line before it becomes that release's iterations. Letters are revisions of the same piece of work.
+
+---
+
+## V1.8.0
+
+Packages the V1.7 iteration line (V1.7.01a to V1.7.18g). Baseline V1.7.18g. The LIBRARY becomes a working surface: a QUEUE built by drag, add folder, drag to reorder in every view, multi-select, swipe to delete, a row menu and the same controls in every view; a save writes exactly what the LIBRARY shows, named by the set's name, date and epoch. AUTO MIX is on whenever the app opens; MIX PT counts back from the song's end by section, segment or phrase, and the mix zone is a tint on the waveform. No content in the code: Chippy is the demo, and everything else comes through Beam Me Up and links, with whole packs downloadable from the site. Pocket Rave is PLAY's own parts, the full app shows only where its page fits, and full screen fills the window by pinch.
+
+- **LIBRARY**
+  - **QUEUE** (BLOG0414 · V1.7.08a): after SETS, a temporary list built by dragging rows (or a press and hold on touch) from any view; it follows every list rule (play rule, REC, AUTO MIX, pairs, save).
+  - **Add folder** (BLOG0435 · V1.7.11a): a folder picker beside add files; the folder and its subfolders go into the same intake as a dropped folder. Not on iPad or iPhone.
+  - **Sets open cleanly** (BLOG0432 · V1.7.13a; BLOG0439 · V1.7.13c): a set zip on an empty deck opens the set first and loads its first song once; set files that share an id open the highest setVersion.
+  - **Drag to reorder** (BLOG0441 · V1.7.13c; BLOG0453 · V1.7.15a): every view keeps a manual order from a drag, shown by a line where the row lands; a column click replaces it. A row lands only on a list place, the QUEUE or PLAY's music row; internal drags never show the drop zone.
+  - **The save writes what the LIBRARY shows** (BLOG0440 · V1.7.13c; BLOG0454 · V1.7.15a): the rows on screen, in that order, with their pairs and automation; "Save OMS set: no songs in the list to save" when there are none.
+  - **LIBRARY expand** (BLOG0451 · V1.7.15a): the list stays where it is and only its bottom edge moves down and back.
+  - **Set file names** (BLOG0457 · V1.7.17a; BLOG0472, BLOG0422 · V1.7.18e): every save, re-save and SELECTA recording is `<SetName>_<YYYYMMDD>_<UnixEpoch>.omsset`, the id the same string; & becomes And, then only letters, digits, - and . stay; unnamed, the QUEUE or an unnamed recording: OMS_Vizzie_Set.
+  - **Drops by kind** (BLOG0460, BLOG0461 · V1.7.17a): on PLAY a song lands on the music row and a shader on the stage; a QUEUE row dropped nowhere stays in the QUEUE.
+  - **Sets and pairs into the QUEUE** (BLOG0458, BLOG0459 · V1.7.17b): a set onto the QUEUE brings its songs in order, each paired song's shader after it; SETS rows reorder by drag.
+  - **Multi-select** (BLOG0462 · V1.7.17c): Shift-click a range, Cmd or Ctrl-click to add; a drag carries the selection in list order.
+  - **Swipe to delete** (BLOG0464 · V1.7.17d): a swipe left on a row (touch or a two-finger trackpad swipe) shows Delete at its right end.
+  - **The same controls in every view** (BLOG0465 · V1.7.17e): swipe Delete and the Delete key on every row (out of the QUEUE, out of SETS, else out of the LIBRARY); a row menu on right-click or a still press and hold (Load or Open, Add to QUEUE, Remove); SETS sorts by NAME or TRACKS; multi-select in every view; Delete in Red Hots.
+  - **Re-saves keep everything** (BLOG0421, BLOG0423 · V1.7.18e): every pair the set came with stays, its shader loaded or not; a row with no BPM takes its song's.
+- **AUTO MIX and SELECTA**
+  - **AUTO MIX on at launch** (BLOG0433 · V1.7.12d), with its default settings; its button turns it off.
+  - **FOLLOW with no pair** (BLOG0434 · V1.7.13a): a song with no pair takes the next shader from the list the music plays from (the QUEUE's shaders, else VISUALS; SHUFFLE one at random), mixed in by the Visual Mix.
+  - **MIX PT** (BLOG0443, BLOG0445, BLOG0449 · V1.7.14a): the box picks the interval (SECT, SEG or PHR, a click steps it) and the knob counts 1 to 8 of it back from the song's end, where the mix starts; MIX DUR is the whole mix in bars from there (mix in, the bass swap, mix out), limited only by the song's end; the number sits beside each knob.
+  - **Sets carry the knobs** (BLOG0444 · V1.7.14b; BLOG0452 · V1.7.15a; BLOG0455 · V1.7.16a): `pointUnit` in the set file (absent reads SECT); a set's automation.start sets the knobs (at load the first song's, while a song plays the next song's); every save writes automation.start on every song.
+  - **The mix zone on the waveform** (BLOG0446, BLOG0447 · V1.7.14c): a tint behind the waveform, Orange Julius 50 % for the mix and Green Slime 40 % for the tempo glide, the crossfade lines Goblin White 80 %; over the zone the message bar shows the AUTO MIX message.
+  - **SELECTA in the LIBRARY's frame** (BLOG0448 · V1.7.14d).
+  - **SELECTA recording stops when PLAY is left** (BLOG0419 · V1.7.18e): leaving PLAY for PERFORM stops and saves it, as its button.
+- **Music clock and tempo**
+  - **QUANT on the screen** (BLOG0415 · V1.7.09a, 09b): while music plays, SHOUT OUT, Pop Out and its full screen land on the QUANT grid.
+  - **A song's own BPM** (BLOG0427, BLOG0418 · V1.7.18e): a song loaded with nothing playing on its surface sets the TEMPO, on any deck; a stop keeps the BPM; PLAY again at a song's end starts it at its own BPM; a mix the song's end cuts short is whole bars.
+- **No content in the code: Chippy** (BLOG0416 · V1.7.10a to 10c): with nothing loaded the deck holds Chippy's tune, its lanes made in code from a fixed seed; the examples loader, the example song and the embedded AMU are gone; content comes through Beam Me Up and links.
+- **The missing-art cover** (BLOG0442 · V1.7.13b): the Yobot Squint from Wes's 2D SVG, black with Green Slime eyes and cups on Barbie Pink.
+- **Piano roll** (BLOG0436 · V1.7.12a to 12d; BLOG0437 · V1.7.13a): a playhead button on PLAY's Music Understanding header (horizontal): on, the whole song across the roll at 100 % with the playhead travelling, the default; off, the playhead fixed in the middle. With the playhead on, a drag moves it 1:1 with the pointer.
+- **GLOBAL and PLAY counters** (BLOG0408 · V1.7.02a; BLOG0412 · V1.7.06a): GLOBAL shows the session's position and time (counted while music plays; grey stopped, cyan playing, pink recording); the song's position and time sit after LOOP.
+- **REC and playback**
+  - **A picked chip clears** (BLOG0407 · V1.7.01a) on a track load, on Esc and on a second click.
+  - **REC on long takes** (BLOG0411 · V1.7.03a): written to the browser's storage as it records, stopped cleanly before space runs out, saved to Downloads.
+  - **REC records the mix** (BLOG0410 · V1.7.04a): the whole output after the safety limiter, so every song after AUTO MIX's handover is in the file.
+  - **One play rule** (BLOG0409 · V1.7.05a): everything plays once and stops at its end; only LOOP repeats; when playback stops, REC stops and saves.
+  - **REC file name** (BLOG0413 · V1.7.07a): `Vizzie_<build>_Shader_<w>x<h>_<Unix epoch>`.
+- **Safety limiter: true peak** (BLOG0425 · V1.7.18e): the clip runs at 4x oversampling, so the output stays under 0 dBTP between samples.
+- **Website packs** (BLOG0383 · V1.7.16a, 16b): on the website the save button downloads a published set's whole pack as one zip (songs, AMUs, covers, paired shaders), which drops back in as a set.
+- **Surfaces**
+  - **Rename and the banner button** (BLOG0470 · V1.7.18a): a double-click or a press and hold edits the artist name or the tagline; the red switch is decoration; the banner button (a biplane, right of the shaka on PLAY and PERFORM) turns the tagline on and off, and it scrolls left to right.
+  - **Full screen by pinch** (BLOG0469 · V1.7.18b): full screen fills the window in any shape; a pinch out on the stage enters, a pinch in, a tap or Esc exits.
+  - **Pocket Rave as PLAY** (BLOG0467, BLOG0468 · V1.7.18c): the controls view is PLAY's own parts in PLAY's order (PLAY tab, MUSIC header, transport row, LIBRARY with its expand, MUSIC UNDERSTANDING with all 12 lanes); MUSIC UNDERSTANDING's expand grows it up over the LIBRARY.
+  - **The full app where it fits** (BLOG0466 · V1.7.18d; BLOG0428 · V1.7.18e; BLOG0473 · V1.7.18f): a landscape window shows the full app only where PLAY's or PERFORM's page fits it, measured from its rows; otherwise Pocket Rave. PERFORM's LIBRARY row wraps, so PERFORM fits down to about 1340 wide. A window too narrow at load shows the picture in Pocket Rave.
+- **Beam Me Up v7.8** (BLOG0471 · V1.7.18a): the script and its README name no local folder.
+- **QUEUE help** (BLOG0475 · V1.7.18g): the help line says swipe left or Delete removes a row and a row dragged out stays.
+- **Documentation V1.8.0** (BLOG0474 · V1.8.0): the doc changes of this roll are listed in BLOG0474.
 
 ---
 
@@ -26,7 +78,7 @@ Packages the V1.6 iteration line (V1.6.01a to V1.6.10d). Baseline V1.6.10d. Sets
   - **SELECTA knobs relabelled and re-ranged** (BLOG0385 P4 · V1.6.04a, 04b): MIX PT (segment lines before the last full section, last section to 10 segments earlier), MIX DUR (instant, 1, 2, 4, 8, 16, 32 bars), TEMPO DUR (instant, 1, 2, 4, 8, 16 bars), VIS MODE.
   - **SELECTA Automation Recording** (BLOG0387 · V1.6.05a to 05d): one SELECTA panel (header with record, the knobs, the tracker); record logs each mix with its knobs, each knob change and each tempo set; VIS FREQ (match, song/2, song/4, song/8, chaos) and VIS DUR (match, instant, 1 beat, 1 bar, 4 bars, 8 bars) join the knobs (05d); the panel opens only with AUTO MIX on (05c).
   - **A set carries its mixing style** (BLOG0376 · V1.6.05b, 07b): a recorded set plays back each transition (MIX PT, MIX DUR, TEMPO DUR, VIS MODE, VIS FREQ, VIS DUR, tempo) and each song's recorded changes; the knobs keep their own values. A recorded transition applies only when the song before it in the set is the one playing (07b); a drop that opens a set on an idle deck loads the set's first song (07b).
-  - **Bar-pinned transitions and set mixing data** (BLOG0378, parked · V1.6.05c, 05d, 07a, 07b): a transition with no MIX PT is pinned to a bar of the outgoing song, up to 64 bars; a set can carry a start bar per song and volume and low-band automation, with a 24 or 48 dB/oct band split, followed in place of the SELECTA curve with AUTO MIX on.
+  - **Bar-pinned transitions and set mixing data** (BLOG0378 · V1.6.05c, 05d, 07a, 07b): a transition with no MIX PT is pinned to a bar of the outgoing song, up to 64 bars; a set can carry a start bar per song and volume and low-band automation, with a 24 or 48 dB/oct band split, followed in place of the SELECTA curve with AUTO MIX on.
   - **SELECTA recording works like REC** (BLOG0397 · V1.6.07c, 07d): one button starts and stops; stop writes the set at once and adds it to SETS; AUTO MIX off while recording writes it too.
   - **Fixes from the Mezcla runs** (BLOG0393 · V1.6.07c): AUTO MIX's incoming deck starts as playing (a `//` comment had hidden it); a set song's recorded changes replay when it loads again or jumps back.
   - **Recorded sets log both tempos** (BLOG0398 · V1.6.07d): the playing tempo and the song's native BPM.
@@ -37,7 +89,6 @@ Packages the V1.6 iteration line (V1.6.01a to V1.6.10d). Baseline V1.6.10d. Sets
 - **Pocket Rave's two views named** (BLOG0394 · V1.6.07c): Canvas view and Controls view.
 - **Documentation V1.7.0** (BLOG0405 · V1.7.0): the doc changes of this roll are listed in BLOG0405.
 
-Parked in this line: BLOG0378 (AUTO MIX follows the set's mix points), BLOG0383 (download a pack), BLOG0384 (instant tempo change at the handover), BLOG0386 (SELECTA presets), BLOG0388 (epoch in the set name), BLOG0389 (asset file naming), BLOG0390 (more SELECTA encoders), BLOG0392 (Ableton sets made for Vizzie), BLOG0395 (the Yodega handler named Beam Me Up), BLOG0396 (GPU device lost). Still open: BLOG0400 (rulings from RUN0011), BLOG0403 (Beam Me Up), BLOG0404 (PM structure).
 
 ---
 
@@ -62,7 +113,6 @@ Packages the V1.5 iteration line (V1.5.01a to V1.5.20a). Baseline V1.5.20a. AUTO
 - **Touch: a finger turns a knob** (BLOG0375 · V1.5.18a): a drag that starts on any knob turns it and never scrolls the page (iPad); SELECTA knobs drag, tap = next, double-tap = default.
 - **Documentation V1.6.0** (BLOG0381 · V1.6.0): The doc changes of this roll are listed in BLOG0381.
 
-Parked in this line: BLOG0376 (an OMS set carries its SELECTA values), BLOG0377 (SELECTA control API), BLOG0378 (AUTO MIX follows the set's mix points). Still open: BLOG0358 (set name shown).
 
 ---
 
@@ -106,7 +156,6 @@ Packages the V1.4 iteration line (V1.4.01a to V1.4.28b). Baseline V1.4.28b. The 
 - **A slow frame bends the music** (BLOG0324 · V1.4.27a; parked): 27a removed the 0.1 s step cap on the audio clock, read the clock smoothly and pulled the music only past 8 ms; headless it passed, on the product owner's Mac the visuals were worse; pulled the same day.
 - **Documentation V1.5.0** (BLOG0363 · V1.5.0): The doc changes of this roll are listed in BLOG0363.
 
-Parked in this line: BLOG0345 (save a set as a zip), BLOG0359 (drag the mix zone), BLOG0324.
 
 ---
 
@@ -166,7 +215,6 @@ Packages the V1.3 iteration line (V1.3.01a to V1.3.38a). Baseline V1.3.38a. Musi
 - **Template skills discussion** (BLOG0287): Closed; the work moves to a Suite PM doc outside the Vizzie backlog.
 - **Documentation V1.4.0** (BLOG0330 · V1.4.0): The doc changes of this roll are listed in BLOG0330.
 
-Parked in this line: BLOG0290 (Q-chips, the name for AMU cue points), BLOG0300 (browser compatibility), BLOG0315 (Shadertoy interoperability), BLOG0323 (RENDER, offline export), BLOG0324 (a slow frame bends the music: a finding; the first fix is in the shader).
 
 ---
 

@@ -1,13 +1,13 @@
-# OMS Vizzie app [Beta V1.7.0] User Guide
+# OMS Vizzie app [Beta V1.8.0] User Guide
 
-**Run date:** 2026-11-26  
-**Current Unix Epoch:** 1795695763  
+**Run date:** 2026-12-06  
+**Current Unix Epoch:** 1796594169  
 **Document purpose:** How to use Vizzie.  
-**Filename:** OMS_Vizzie_Beta_V1_7_0_E_UserGuide_All.md  
+**Filename:** OMS_Vizzie_Beta_V1_8_0_E_UserGuide_All.md  
 
 ## About this document
 
-Vizzie Beta V1.7.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
 
 ---
 
@@ -34,12 +34,12 @@ Vizzie saves nothing. Your gig folder is the set: the MP3s, their Music Understa
 
 ## 2. Where to find Vizzie
 
-Go to **vizzie.onemanshyo.com**, or open `OMS_Vizzie_Beta_V1_7_0.html` in a WebGPU-capable browser: current Chrome, Edge or Safari on desktop, or Safari on iOS / iPadOS 26 or later. The reference track's analysis is embedded, so it works immediately. On the website the example audio loads by itself and the LIBRARY lists the demo sets; opened as a local file, load an audio file to hear it (drop it anywhere in the app, or double-click the cover or the waveform).
+Go to **vizzie.onemanshyo.com**, or open `OMS_Vizzie_Beta_V1_8_0.html` in a WebGPU-capable browser: current Chrome, Edge or Safari on desktop, or Safari on iOS / iPadOS 26 or later. It opens playing Chippy's tune with nothing loaded, so it works immediately. On the website the LIBRARY lists the published sets; opened as a local file, drop your music in (anywhere in the app), or use add files or add folder.
 
 On iPhone and iPad, Safari plays the music when you tap PLAY, with the silent switch on or off.
 
 ## 3. Navigation
-**Blueprints:** the drawings are in `OMS_Vizzie_Beta_V1_7_0_F_Blueprints.pdf`, one sheet per page; sheet 1, SURFACE MAP.
+**Blueprints:** the drawings are in `OMS_Vizzie_Beta_V1_8_0_F_Blueprints.pdf`, one sheet per page; sheet 1, SURFACE MAP.
 
 This section covers:
 - **PLAY**: tab (3.1)
@@ -54,7 +54,7 @@ This section covers:
 **Blueprints:** sheet 2, PLAY (DESKTOP).
 
 Music and visuals: one deck, its shader on the stage, the LIBRARY, effects, and the Music Understanding that drives it all. The deck is PLAY's own (3.3.1). On the website PLAY opens; off the website CREATE opens.
-- **Header**, on every tab: above it the strip with the red power light and five jacks. Tap the power light to type your own name in place of ONEMANSHYO and your own tagline (up to 75 characters each; Enter keeps, Esc cancels, empty goes back to the default); it lasts until you reload the page.
+- **Header**, on every tab: above it the strip with the red switch and five jacks (the red switch is decoration). **Double-click** or **press and hold** the artist name (ONEMANSHYO) or the tagline to type your own (up to 75 characters each; Enter or a click outside keeps it, Esc cancels, empty goes back to the default); it lasts until you reload the page.
 - **GLOBAL section** on top (3.1.1).
 - **MUSIC section** (3.1.2) on the left: on its header what plays next (PLAY NEXT · CONTINUOUS · SHUFFLE · AUTO MIX · SELECTA); then the cover and waveform, the controls row, and the LIBRARY section below them.
 - **VISUALS section** (3.1.3) on the right: the stage, with FOLLOW, the visual PLAY NEXT, CONTINUOUS and SHUFFLE, then Code, Pop Out, orientation and REC on its header.
@@ -62,12 +62,13 @@ Music and visuals: one deck, its shader on the stage, the LIBRARY, effects, and 
 - **Message bar** (3.1.5) at the bottom of the screen.
 
 #### 3.1.1 GLOBAL section
-The thin strip under the GLOBAL header: settings you set and leave. **TEMPO · QUANT · position · Shaka.**
+The thin strip under the GLOBAL header: settings you set and leave. **TEMPO · QUANT · session position · session time · Shaka · banner.**
 - **TEMPO.** Click it, then Shift+↑ / ↓ for one BPM, Shift+← / → for a hundredth of a BPM, or type a value and press Enter. The TEMPO follows the song as it was recorded: a song with a tempo change plays its changes, and the number moves with it. Set it yourself and it holds until a track loads; double-click to follow the song again. A song with tempo changes starts at its main tempo, the one most of its bars play at. The audio, the visual and the piano roll all follow, locked to the beat. The range is half to one and a half times the track's tempo.
 - **QUANT.** The same value as on PERFORM (3.3.6): cues, PLAY, CUE and shader loads wait for the next step while the music plays. Click it, then Shift+↑ / ↓ or scroll; double-click = 1/4.
-- **Position.** Where you are in the track, in bars.beats.sixteenths. It turns pink while REC records.
+- **Session position and session time.** How long the music has played this session, in bars.beats.sixteenths and hh:mm:ss, across songs and mixes, until you reload the page. They count only while music plays: grey stopped, cyan playing, pink while REC records.
 - **Shaka** (SHOUT OUT): click it to show the credits bottom left of the picture: "Music: title · artist" and "Visual: title · author". They stay while it is lit; click again to hide them. One switch for PLAY, CREATE and PERFORM, **on** when you open the app. The text is solid white over a soft dark shade at the bottom of the picture, which fades in and out with SHOUT OUT over one beat. In square and vertical pictures on PLAY, a line too long for the picture keeps its label (Music: or Visual:) still and scrolls the rest. On PERFORM each deck shows its own credits, and OUT shows one strip scrolling right to left: Deck A with its Music and Visual lines, then Deck B; a deck with MUSIC and VISUAL both at 0 is left out.
-  - **The tagline line:** the header's tagline ("Music makes magic!", or your own) can scroll across the top of the picture, with its own shade, on PLAY, OUT and both pop-outs. It starts off; **double-click the tagline in the header** to turn it on (the header text turns orange) or off (grey).
+  - While the music plays with QUANT set, SHOUT OUT changes on the next step, in time with the music (handy for screen recordings).
+- **Banner** (a little biplane, right of the Shaka): turns the tagline line on and off. The header's tagline ("Music makes magic!", or your own) then flies left to right across the top of the picture, with its own shade, on PLAY, OUT and both pop-outs. It starts off; on, the button lights cyan and the header text turns orange.
 
 #### 3.1.2 MUSIC section
 **Blueprints:** sheet 8, PLAY · LIBRARY, FX AND PLAY CONTROLS.
@@ -77,7 +78,7 @@ The left side of PLAY: the MUSIC header, the cover and waveform, the controls ro
 ##### 3.1.2.1 MUSIC header
 PLAY NEXT, CONTINUOUS PLAY, SHUFFLE, AUTO MIX and SELECTA, at the right of the header. CONTINUOUS PLAY, SHUFFLE and AUTO MIX light cyan while on.
 - **PLAY NEXT** (next-track icon): the next track in the LIBRARY list, as it is shown, plays from the start now. After the last track it goes back to the first.
-- **CONTINUOUS PLAY** (playlist icon), on when you open the app: when a track ends (LOOP off) the next track in the list plays from the start.
+- **CONTINUOUS PLAY** (playlist icon), on when you open the app: when a track ends the next track in the list plays from the start; after the list's last song it stops ('End of the list'), unless LOOP is on, which plays the list again. With it off (and AUTO MIX off) a song plays once and stops at its end ('End of track').
 - **SHUFFLE** (crossed arrows): on, the LIBRARY list is put in a random order, with the playing track first and still playing; PLAY NEXT and CONTINUOUS PLAY then follow that order, as streaming players do. Off, the list goes back to its own order.
 - **AUTO MIX** (blender): each song mixes into the next (3.1.2.2).
 - **SELECTA** (record): opens the SELECTA panel (the knobs, recording and the tracker), how AUTO MIX mixes; with AUTO MIX on only (3.1.2.2).
@@ -86,23 +87,25 @@ PLAY NEXT, CONTINUOUS PLAY, SHUFFLE, AUTO MIX and SELECTA, at the right of the h
 **Blueprints:** sheet 13, AUTO MIX; sheet 14, SELECTA · PARAMETERS; sheet 15, AUTO MIX · THE ZONE; sheet 16, AUTO MIX · THE MIX.
 
 A party feature on PLAY: with **AUTO MIX** on, each song in the list mixes into the next, the way a DJ would. **AUTO MIX** runs the mix; the **SELECTA** decides how it sounds and looks.
-- **Turn it on** with the blender button on the MUSIC header. It is off when you open the app. While it is on, the list plays on at the end of a song even with CONTINUOUS PLAY off.
+- **It is on** when you open the app; the blender button on the MUSIC header turns it off and on. While it is on, the list plays on at the end of a song even with CONTINUOUS PLAY off.
 - **What happens:** about 30 seconds before the mix, the next song in the list loads (the one PLAY NEXT would play, SHUFFLE's order included); the message bar says when it comes in ('AUTO MIX: NAME comes in at bar 129'). At that bar the next song starts at its own bar 1, on the beat, and the two blend over the mix. At the end, the next song simply carries on as the song on the deck: its name, cover, waveform and Music Understanding. The song before stops.
 - **The visuals mix too:** if the next song has a paired shader, it comes up on the stage as the music does and takes over at the end, blended in the SELECTA's mode. With FOLLOW off and the visual CONTINUOUS on, the visual list's next shader blends in instead (3.1.3.1).
 - **Every mix happens**, whatever the two tempos. During the mix the tempo holds where it is and the next song is matched to it; after the mix the tempo moves to the new song's own tempo, over the bars the SELECTA's TEMPO knob says. A TEMPO you typed yourself is left alone.
-- **On the waveform:** with AUTO MIX on, the mix is shaded orange where it will happen, with a line where each part starts, and two curves show how the songs move: the incoming song in green, the outgoing song in white; solid = volume, dashed = bass. It redraws as soon as you turn a SELECTA knob.
+- **On the waveform:** with AUTO MIX on, the mix shows as an orange tint behind the waveform, then a green tint for the bars the tempo takes to settle after it; white lines show how the songs move: solid = volume, dashed = bass. Hover over the tint and the message bar shows the AUTO MIX message. It redraws as soon as you turn a SELECTA knob.
 - **Stopping a mix:** pause, a seek, loading a track, PLAY NEXT, leaving PLAY or turning AUTO MIX off during a mix ends it: the incoming song stops and the first one plays on as it was.
-- **SELECTA** (the record button) opens the SELECTA panel over the LIBRARY, with AUTO MIX on only (with AUTO MIX off the button is dimmed and says to turn it on). The panel has the SELECTA header (record, the dice), six knobs and the tracker. Each knob sets how the next mix goes, for this session:
-  - **MIX PT** (MIX POINT): where the mix sits: at the start of the song's last full section, or 1 to 10 segments earlier (−N seg). The song then hands over earlier, and its last bars are not played.
-  - **MIX DUR** (MIX LENGTH): how long the mix is: instant (a cut), 1, 2, 4, 8, 16 or 32 bars, half on each side of the line; shorter where a section is shorter.
+- **SELECTA** (the record button) opens the SELECTA panel in the LIBRARY's frame, with AUTO MIX on only (with AUTO MIX off the button is dimmed and says to turn it on). The panel has the SELECTA header (record, the dice), six knobs and the tracker. Each knob sets how the next mix goes, for this session:
+  - **MIX PT** (MIX POINT): where the mix starts. The box under the knob picks what to count, **SECT**, **SEG** or **PHR** (click it to step), and the knob counts 1 to 8 of them back from the song's end (1 = the start of the last one). The song then hands over earlier, and its last bars are not played.
+  - **MIX DUR** (MIX LENGTH): the whole mix: instant (a cut), 1, 2, 4, 8, 16 or 32 bars from the mix point: the next song comes in over the first half, the bass swaps at the halfway, this song goes out over the second half. Only the song's end can make it shorter, and then the number shows the real length.
+  - The number beside each of these knobs shows its value (MIX PT −1, MIX DUR 32, TEMPO DUR 16).
   - **TEMPO DUR** (TEMPO AFTER MIX): how long the tempo takes to reach the new song's own after the mix: instant, 1, 2, 4, 8 or 16 bars.
   - **VIS MODE**: how the two visuals blend, from PERFORM's modes (MIX to COLOR).
   - **VIS FREQ** (VISUAL CHANGE): when the visual changes: **match** (at each mix), **song/2**, **song/4**, **song/8** (that many visuals per song, each change on the nearest section line, the next shader from the visual list), or **chaos** (random phrase lines, each with a random shader). The dice on the SELECTA header, lit on chaos, rolls new lines and shaders.
   - **VIS DUR** (VISUAL BLEND LENGTH): how long the visual blend takes: match (as long as the mix), instant, 1 beat, 1 bar, 4 bars or 8 bars.
   - Drag a knob up or down (mouse or finger), or click / tap it for the next step (Shift+click goes back); the wheel and the arrow keys step too. **Double-click** (or double-tap) a knob for its default. The message bar names each knob in full. All at the minimum is a hot, radio-style mix; all at the maximum a long house blend.
-- **Record your mix:** press record in the SELECTA panel. Every AUTO MIX mix is logged with the knobs as they stood, and every knob change and tempo you set is logged at its bar; the tracker shows each one. It records the moves only, no sound or picture. Press it again to stop: the mix is saved as a set (`NAME_<number>.omsset`, in Downloads) and added to SETS at once. Turning AUTO MIX off while recording saves it too. If only the first song was logged, nothing is saved. Leaving the page while recording loses it, as REC does.
-- **Play a recorded set:** open the set, turn AUTO MIX on and play: each song mixes in exactly as recorded (its point, length, tempo and visuals); the mix message says "the set's recorded transition". The knobs keep their own values and apply to any song without a recorded mix. If a song of the set is missing from the LIBRARY, the mix after it uses the knobs. A set made from an Ableton mix can also carry where each song starts and its volume and bass moves; with AUTO MIX on, they are followed.
-- **SELECTA 1** (house club) is the SELECTA built in, and its values are the knobs' defaults: the last full section, 32 bars, 16 bars of tempo, MIX, visuals changing at each mix. In the first part, the next song comes up from silent with its bass out; in the second, the bass swaps from one song to the other; in the last bar the first song goes out. The visuals blend in MIX across the last part. After the mix the tempo moves to the new song's over 16 bars.
+- **Record your mix:** press record in the SELECTA panel. Every AUTO MIX mix is logged with the knobs as they stood, and every knob change and tempo you set is logged at its bar; the tracker shows each one. It records the moves only, no sound or picture. Press it again to stop: the mix is saved as a set (`NAME_<date>_<number>.omsset`, in Downloads) and added to SETS at once. Turning AUTO MIX off, or leaving PLAY for PERFORM, while recording saves it too. If only the first song was logged, nothing is saved. Leaving the page while recording loses it, as REC does.
+- **Sets set the knobs:** a set can carry each song's mix settings; while a song plays, the knobs show the next song's and the mix uses them. Saving a set writes them back.
+- **Play a recorded set:** open the set and play with AUTO MIX on: each song mixes in exactly as recorded (its point, length, tempo and visuals); the mix message says "the set's recorded transition". The knobs keep their own values and apply to any song without a recorded mix. If a song of the set is missing from the LIBRARY, the mix after it uses the knobs. A set made from an Ableton mix can also carry where each song starts and its volume and bass moves; with AUTO MIX on, they are followed.
+- **SELECTA 1** (house club) is the SELECTA built in, and its values are the knobs' defaults: the last section (SECT −1), 32 bars, 16 bars of tempo, MIX, visuals changing at each mix. In the first half, the next song comes up from silent with its bass out; at the halfway the bass swaps from one song to the other; in the last bar the first song goes out. The visuals blend in MIX across the last part. After the mix the tempo moves to the new song's over 16 bars.
 
 ##### 3.1.2.3 Cover and song info
 The cover shows the track's art. **Click** it to show the song info over the waveform: one line, title · artist · BPM · key, scrolling. It stays until you click the cover again. **Double-click** the cover to pick an audio file or the track's Music Understanding `.json`.
@@ -115,20 +118,20 @@ The whole track with the playhead.
 - **Drag** to scrub.
 - **Double-click** to pick an audio file or its `.json`.
 
-Audio isn't needed to press PLAY: Vizzie runs from the embedded Music Understanding analysis.
+With nothing loaded, Vizzie plays Chippy's tune, and every lane follows it.
 
 ##### 3.1.2.5 Controls row
 **Blueprints:** sheet 8, PLAY · LIBRARY, FX AND PLAY CONTROLS.
 
-Under the waveform: PLAY, CUE and LOOP on the left; EQ, FX and Settings on the right.
+Under the waveform: PLAY, CUE, LOOP, then the song position and song time (grey stopped, cyan playing, pink recording; they start again with each song); EQ, FX and Settings on the right.
 - **PLAY / PAUSE** starts and stops. **Spacebar** does the same.
 - **CUE**, right of PLAY / PAUSE: back to the start of the track. While the track plays it jumps on the next QUANT step and plays on, as a chip click; paused, at once. A chip loop is released.
-- **LOOP**, off when you open the app. On, the whole track loops. Click a piano roll block while LOOP is on and that block loops instead (the jump lands on QUANT); click the lit block again to go back to the whole track. Off, the track stops at its end and the playhead goes back to the start.
+- **LOOP**, off when you open the app. On, what is playing repeats: the song, or with CONTINUOUS or AUTO MIX on, the whole list. Click a piano roll block while LOOP is on and that block loops instead (the jump lands on QUANT); click the lit block again to go back. Off, everything plays once and stops at its end, the playhead left there; PLAY from there starts from the top, at the song's own tempo.
 - **EQ** opens the deck's EQ and RGB (3.1.2.6).
 - **FX** opens the effects (3.1.2.6). Its dot lights while any effect is turned; **Shift+click** puts every effect back to neutral.
 - **Settings** (gear) opens the shader's settings (3.1.3.7).
 
-EQ, FX, Settings and SELECTA open one at a time, in one panel over the LIBRARY, each column of knobs in its own outlined box; click the lit button again to close it. The piano roll orientation, zoom and SOLO are on the Music Understanding header (3.1.4). **Music Visual Pair** is in the LIBRARY header (3.1.2.7).
+EQ, FX and Settings open one at a time, in one panel over the LIBRARY (SELECTA in the LIBRARY's own frame), each column of knobs in its own outlined box; click the lit button again to close it. The piano roll orientation, zoom and SOLO are on the Music Understanding header (3.1.4). **Music Visual Pair** is in the LIBRARY header (3.1.2.7).
 
 **Touch:** on an iPad or a phone, put a finger on any knob and drag up or down to turn it; the page does not scroll.
 
@@ -147,26 +150,32 @@ The music effects play on PLAY and Pocket Rave; the visual effects show on the s
 **Blueprints:** sheet 8, PLAY · LIBRARY, FX AND PLAY CONTROLS; sheet 18, SETS AND BEAM ME UP.
 
 The same LIBRARY as PERFORM's (3.3.10), always open under the controls row. On the website it lists the content published with Beam Me Up (8.2), the artist's own sets of music and visuals, paired and ready to play (3.3.11), and opens with the first set applied.
-- **Header:** ALL · MUSIC · VISUALS · SETS · expand · add files ........ Music Visual Pair · save · X (3.3.10).
-- **Expand** (bulleted list, right of SETS): the list slides down over the left half of Music Understanding, to its bottom, so more rows show (for example while pairing songs and shaders); the filter buttons stay where they are. Press it again, press **Escape**, or open EQ, FX, Settings or SELECTA to bring it back. Not on phones or in CREATE.
+- **Header:** ALL · MUSIC · VISUALS · SETS · QUEUE · expand · add files · add folder ........ Music Visual Pair · save · X (3.3.10).
+- **QUEUE:** a list you build as you go. Drag a song or a shader onto QUEUE, or into the QUEUE at the place it should go (on iPad and iPhone: hold a row, then drag). A song brings its paired shader; a set dragged from SETS brings all its songs in order. Click QUEUE to see it; drag rows to reorder. It plays, mixes, records and saves as any set, and the next song comes from it while it plays. A song already queued is not added twice. A reload or X empties it.
+- **Expand** (bulleted list): the list's bottom edge moves down over the left half of Music Understanding, so more rows show; the headers stay where they are. Press it again, press **Escape**, or open EQ, FX, Settings or SELECTA to bring it back. Not in CREATE.
 - **Add files** (folder with a plus): opens your device's file picker; the files come in exactly as a drop (3.1.2.8): songs, their `.json`, shaders, covers, playlists, `.omsset` and `.zip` files. On an iPad, where nothing can be dropped, this is how a pack gets in.
+- **Add folder** (beside add files, on a computer): pick a whole folder; everything in it, subfolders too, comes in as if you had dropped the folder.
 - **Music Visual Pair** (speaker, link, camera), beside save: pairs the song on the deck with the shader on the stage. Lit = paired. Load a paired song from the LIBRARY, onto any deck, and its shader comes with it. Click the lit button to unpair. One shader per song; a shader can pair with many songs. Pairs last for the session, on PLAY and PERFORM; to keep them, save an OMS set (3.3.11). The pitch always moves with the tempo, like a turntable (KEY LOCK is no longer offered).
 - The list always ends on a whole row.
 - **Double-click** (or double-tap) a track, or select it and press **Enter**: it loads and plays from the start. A shader loads onto the stage. While a track plays, a new track stops it and loads stopped at the start (press PLAY to start it); a shader swaps on QUANT.
-- **Click** an entry to select it; then ↑ / ↓ (or W / S) move the selection, ← / → (or A / D) load it, Delete removes it from the library.
-- **Drag** an entry onto the deck to load it.
+- **Click** an entry to select it; then ↑ / ↓ (or W / S) move the selection, ← / → (or A / D) load it, Delete removes it.
+- **Select several:** Shift-click selects a range, Cmd-click (Ctrl on Windows) adds or takes out one row; drag any of them and they all go, in the list's order. A plain click or Escape clears the selection.
+- **Your own order:** drag a row to a new place in any view (a line shows where it lands). The view keeps that order, and play and save follow it; click a heading to sort again.
+- **Delete:** swipe left on a row (or two fingers left on a trackpad) for a red Delete at its end; tap it. A swipe right or a tap elsewhere closes it. In the QUEUE it takes the row out of the QUEUE, in SETS the set out of SETS (its songs stay), anywhere else out of the LIBRARY. The Delete key does the same.
+- **Row menu:** right-click a row, or press and hold it without moving: Load (Open for a set), Add to QUEUE, Remove.
+- **Drag** a song onto the cover or waveform to load it, a shader onto the stage. A row dropped anywhere else does nothing, so a missed drop never changes what plays.
 - **Add files** by dropping them anywhere (3.1.2.8), or with the add files button.
 - **Open a set:** double-click (or double-tap) a set, or select it and press Enter: its songs show, in the set's order ('Set NAME: N tracks · double-click a track to play it'). Nothing loads and the music plays on. Double-click a song to play it; from then on PLAY NEXT, CONTINUOUS and AUTO MIX carry on through that set, even while you browse another. On PERFORM a double-click on a set only applies it (3.3.11).
-- **Import a set:** drop a set (a zip, an `.omsset`, or files with one), or pick it with add files: it opens by itself, as a double-click would. With several, the first in the list opens. With nothing playing, the deck loads the set's first song.
+- **Import a set:** drop a set (a zip, an `.omsset`, or files with one), or pick it with add files: it opens by itself, as a double-click would. With several, the first in the list opens. With nothing playing, the deck loads the set's first song, once. Two versions of one set (the same id): the newest version opens.
 - **Links:** on the website a set, a song or a shader has its own address and page (8.3). A set link opens with the set applied and its first song loaded; a song link loads that song with its visual; the first tap plays it (a browser rule). Bookmarks and shared links show the name.
 
 An entry on the deck is tinted yellow. Website tracks are fetched when you load them, so the page opens quickly.
 
 ##### 3.1.2.8 Dropping files
-Drop files or a folder anywhere in the app, on any tab: MP3s, their Music Understanding `.json`, `.wgsl` shaders, square cover images, `.m3u8` playlists, `.omsset` files and `.zip` files. While you drag, one overlay covers the window: "Drop files" and the types it takes. Everything goes into the LIBRARY (3.1.2.7), and the LIBRARY's summary is the last message in the bar.
+Drop files or a folder anywhere in the app, on any tab: MP3s, their Music Understanding `.json`, `.wgsl` shaders, square cover images, `.m3u8` playlists, `.omsset` files and `.zip` files. While you drag files in from your computer, one overlay covers the window: "Drop files" and the types it takes (dragging rows inside the app never shows it). Everything goes into the LIBRARY (3.1.2.7), and the LIBRARY's summary is the last message in the bar.
 
 What also loads onto a deck:
-- **Nothing playing, on a one-deck tab** (PLAY, CREATE, HELP, ABOUT, LEARN, Pocket Rave): the deck loads the alphabetically first song of the drop (by title; a song with its `.json` first) with its own `.json` and cover, and the alphabetically first shader (at its newest `_V##`). The LIBRARY goes to ALL.
+- **Nothing playing, on a one-deck tab** (PLAY, CREATE, HELP, ABOUT, LEARN, Pocket Rave): the deck loads the alphabetically first song of the drop (by title; a song with its `.json` first) with its own `.json` and cover, and the alphabetically first shader (at its newest `_V##`). The LIBRARY goes to ALL. A drop with a set in it opens the set and loads its first song instead.
 - **A song playing, or on PERFORM:** nothing loads; the drop goes into the LIBRARY only and the LIBRARY stays as it is. The song and its shader carry on. Load from the LIBRARY.
 
 A drop applies no set (3.3.11).
@@ -199,19 +208,21 @@ The line beside the buttons says what happened: applied, exported, copied, or "e
 Code is on every stage: PLAY, CREATE and each PERFORM deck (3.3.3).
 
 ##### 3.1.3.3 Pop Out
-Opens the visual in its own window. Double-click that window for fullscreen. The picture renders at the window's size, so it stays sharp however big you make it; SHOUT OUT and the tagline sit on the picture.
+Opens the visual in its own window. Double-click that window for fullscreen. While music plays with QUANT set, the picture comes in on the next step.
+
+**Full screen:** pinch out on the stage (two fingers, or a trackpad pinch) and the picture fills the whole screen, any shape, no bands. Pinch in, tap or press Escape to come back. The picture renders at the window's size, so it stays sharp however big you make it; SHOUT OUT and the tagline sit on the picture.
 
 ##### 3.1.3.4 Orientation
 Cycles the visual through 16:9, 1:1 and 9:16.
 
 ##### 3.1.3.5 ● REC
-Records the visual with the track's music to a file (MP4, or WebM where MP4 is not offered), from the playhead, at the orientation's full export size: 1920 × 1080, 1080 × 1080 or 1080 × 1920. With SHOUT OUT on, the credits, the tagline and their shade are recorded as they show on the stage; off, the picture only.
+Records the visual with the music (the whole output, every song and mix) to a file (MP4, or WebM where MP4 is not offered), named `Vizzie_<build>_Shader_<size>_<number>`, from the playhead, at the orientation's full export size: 1920 × 1080, 1080 × 1080 or 1080 × 1920. With SHOUT OUT on, the credits, the tagline and their shade are recorded as they show on the stage; off, the picture only.
 - **Stopped, a block picked:** click a piano roll block while stopped, then REC. It records exactly that block and stops at its end. With LOOP on, the block loops and the recording runs until you press REC again.
 - **Stopped, nothing picked:** records from the playhead to the end of the track. With LOOP on, it runs on until you press REC again.
 - **A range picked** (3.1.4.3): REC jumps to its start and records it once; with LOOP on, it loops until you press REC again.
 - **Playing:** records from where you are.
 
-REC records live: a shader too heavy to draw every frame in time leaves frames out of the file.
+REC records live: a shader too heavy to draw every frame in time leaves frames out of the file. It keeps recording across songs and mixes, and stops and saves when the music stops. Long takes are kept safe in the browser as they record; if space runs low it says so, and stops and saves before it runs out. A take left by a closed tab is saved the next time Vizzie opens.
 
 Click REC again to stop early. The file downloads when the recording ends.
 
@@ -279,11 +290,11 @@ Six groups (RHYTHM, STRUCTURE, KEY, PACE, LOUDNESS, INSTRUMENTS) holding twelve 
 Each lane is a chip. Click a chip (or select it and press Enter) to solo the lane; solos stack. Click a group's colour bar (or Enter) to solo the whole group. **SOLO**, at the right of the Music Understanding header, lights while any lane or group is soloed; click it to clear all solos.
 
 ##### 3.1.4.3 Piano roll
-Each lane's music data moving through the centre playhead, counted in beats, at any tempo. It opens at 25 %, horizontal.
-- **Drag** it to scrub.
+Each lane's music data, counted in beats, at any tempo. On PLAY it opens horizontal at 100 % with the **playhead** button on: the whole song across the roll and the playhead travelling over it (zoomed in, the roll pages). Press the playhead button (left of orientation) for the playhead fixed in the middle, the song scrolling past; each press goes to 100 %.
+- **Drag** it to scrub (playhead on: the playhead moves with your drag).
 - **Click** a block to cue to its start: a beat, bar, section, segment, phrase, key or pace change. While the track plays, the cue waits for the next QUANT step. These are your cue points, straight from Music Understanding; nothing needs saving.
 - **LOOP on:** the clicked block loops (3.1.2.5).
-- **Stopped:** the clicked block is picked: the playhead moves to its start, the block lights, and REC records exactly that block (3.1.3.5). Moving the playhead any other way, or PLAY, clears the pick.
+- **Stopped:** the clicked block is picked: the playhead moves to its start, the block lights, and REC records exactly that block (3.1.3.5). Moving the playhead any other way, PLAY, loading a track, Escape or a second click on the block clears the pick.
 - **A range:** click a section, segment or phrase block, then **Shift+click** another (in the same lane or another structure lane, before or after it): everything from the earlier start to the later end is picked. While playing with LOOP on, it loops at once. On PLAY the range stays, lit cyan across all three structure lanes, through scrubbing, PLAY and LOOP; REC renders it; Escape or a plain block click clears it.
 - **Orientation** (a little cascade of bars on the Music Understanding header, left of the %): the piano roll horizontal or vertical.
 - **Zoom** (the % field on the Music Understanding header, left of SOLO): click it, then Shift+↑ / ↓ through 0, 25, 50, 75 and 100. 0 is the closest view, 100 the whole song. Pinch, or ctrl + wheel on the roll, zooms too.
@@ -359,7 +370,7 @@ MASTER moves by itself:
 
 **Click** a deck's MASTER to pick it by hand. The pick holds until the next start or stop of a deck, or an MUSIC going up or down; then the automatic rules take over again.
 
-The tempo never changes on a handover, so nothing jumps. A track loaded on a deck sets the tempo only when the other deck is not playing and this deck is MASTER; a playing deck is never retempoed by the other deck's load.
+The tempo never changes on a handover, so nothing jumps. A track loaded with neither deck playing sets the tempo to its own, on either deck, and that deck becomes MASTER; a playing deck is never retempoed by the other deck's load.
 
 #### 3.3.6 Starting and cueing in time (QUANT)
 - **PLAY** on a deck, while the other deck is playing, waits for the next QUANT step of the master grid, then starts this deck from the matching place in its own track, so the two land together. PLAY blinks while it waits; press it again to cancel.
@@ -441,16 +452,17 @@ Drop files, folders (subfolders included) or zip files anywhere in the app (3.1.
 
 One message in the bar sums up what was added, skipped and ignored. Dropping the same name again replaces its entry.
 
-**Header:** **ALL · MUSIC · VISUALS · SETS ........ save · X**, on one line.
+**Header:** **ALL · MUSIC · VISUALS · SETS · QUEUE ........ save · X** (on a narrow window it wraps to two lines).
 - **ALL** shows the tracks and the shaders, **MUSIC** the tracks, **VISUALS** the shaders, **SETS** the sets (3.3.11).
 - **Save** (an arrow down onto a line), left of X: saves an OMS set (3.3.11).
-- **X**, at the far right, clears the LIBRARY: tracks, covers, shaders and sets. The list goes back to ALL. The decks keep what they have; a playing track plays on.
+- **QUEUE**, the same as PLAY's (3.1.2.7).
+- **X**, at the far right, clears the LIBRARY: tracks, covers, shaders, sets and the QUEUE. The list goes back to ALL. PERFORM's decks keep what they have; PLAY goes back to Chippy.
 
 **Sort header:** the headings above the rows. Tracks show **TITLE · ARTIST · BPM · KEY**; VISUALS shows **TITLE · AUTHOR · VER · TYPE**. Click a heading to sort by it (▲ / ▼), click it again to reverse. It opens on TITLE, A to Z, alphanumeric (2 before 10). A row without the sorted value goes last. SHUFFLE on PLAY keeps its own order; the headings then show no arrow. A set applied can be sorted by its headings too; while it is sorted, a cyan dot at the right end of the headings puts the playlist order back (so does picking the set again).
 
 **Names:** a track shows its MP3 tags: title and artist. Without a title tag, the file name; other formats (WAV, M4A and so on), the file name. BPM and KEY come from the track's Music Understanding; KEY is the key the song spends longest in (Em, F#m, C). A shader shows its `@title`, `@author`, version and `@type` (3.1.3.8). The same names show in the deck's song info and the message bar.
 
-**Entries:** click to select (cyan border); the list then takes the keys: ↑ / ↓ (or W / S) move the selection and show its name in the message bar, A or ← loads it on Deck A, D or → on Deck B, Delete removes it from the library (a deck keeps what it has). ↑ or W on the top row goes up to the header's lit button; on the header, A / D (or ← / →) move along it and S (or ↓) goes down into the list. Or drag an entry onto a deck. A track loaded onto a playing deck stops it and loads stopped (3.3.4). An entry on a deck is tinted yellow.
+**Entries:** click to select (cyan border); the list then takes the keys: ↑ / ↓ (or W / S) move the selection and show its name in the message bar, A or ← loads it on Deck A, D or → on Deck B, Delete removes it from the library (a deck keeps what it has). ↑ or W on the top row goes up to the header's lit button; on the header, A / D (or ← / →) move along it and S (or ↓) goes down into the list. Or drag an entry onto a deck. A track loaded onto a playing deck stops it and loads stopped (3.3.4). An entry on a deck is tinted yellow. Select several, reorder, swipe to delete and the row menu work as on PLAY (3.1.2.7); the menu loads on Deck A or Deck B.
 
 The LIBRARY is what you dropped this session. Nothing is saved.
 
@@ -461,15 +473,15 @@ A set is a playlist. Export one from your music player as `.m3u8` (Swinsian, for
 - **Double-click** (double-tap) a set, or select it and press **Enter**, to apply it: the list goes to MUSIC with that set's tracks in the set's order, and MUSIC and SETS light. The applied set is cyan, with a cyan dot.
 - Double-click or Enter on the applied set turns it off. On another set, it switches.
 - A set stays applied through MUSIC and VISUALS and through loading a track or shader. **ALL** clears it, and so does a drop with nothing playing.
-- On a set row, ← / → and Delete do nothing.
+- **NAME · TRACKS** headings sort the sets (again = reverse); drag a set row to your own place. Delete takes a set out of SETS; its songs stay.
 
 Sets are held for the session.
 
 **A folder is a set.** Drop a folder of tracks (each MP3 with its Music Understanding `.json`) that has no `.m3u8` or `.omsset` in it, and it becomes a set named after the folder, its tracks A to Z by file name. Drop several folders and each becomes its own set.
 
-**OMS sets** keep a set and its Music Visual Pairs in one `.omsset` file. Click **save** in the LIBRARY header: with a set applied, the file is named after the set; with none applied, the set is your paired songs and you name it (Enter = save, Escape = cancel). It goes to Downloads ("OMS set saved: … (Downloads)"). Drop it back in, alone or with your library, and the set and its pairs return. A pair whose shader is not in the LIBRARY is skipped and counted.
+**OMS sets** keep a set, its Music Visual Pairs and each song's mix settings in one `.omsset` file. Click **save** in the LIBRARY header: it saves exactly the songs the LIBRARY shows, in the order shown, from ALL, MUSIC, a set or the QUEUE. A set keeps its name; otherwise you name it (Enter = save, Escape = cancel). The file is named `<SetName>_<date>_<number>.omsset` (& becomes And; spaces and other symbols are left out), so nothing is ever overwritten. It goes to Downloads ("OMS set saved: … (Downloads)"). Saving a set again keeps every pair and setting it came with. Drop it back in, alone or with your library, and the set and its pairs return. A pair whose shader is not in the LIBRARY is skipped and counted.
 
-**Yodega** (on the website): the artist's own sets, the YoPacks, each song paired with its shader. On PLAY, double-click one and it plays through: each song brings its visual. Each pack has its own link (3.1.2.7). The demo album that used to sit beside them has gone for now; the reference song with its default shader stays the default.
+**Yodega** (on the website): the artist's own sets, the YoPacks, each song paired with its shader. On PLAY, double-click one and it plays through: each song brings its visual. Each pack has its own link (3.1.2.7). On the website, **save** on a published set downloads the whole pack as one zip: the set, its songs and their `.json`, covers and visuals; drop it back in, or pick it with add files, and the set returns.
 
 #### 3.3.12 EQ
 The EQ drawer: a TRIM and a 3-band EQ for each deck's music, and a TRIM and RGB, the visual EQ, for each deck's picture. Four columns, as the mixer: RGB outside (under the VISUAL encoders), EQ inside (under the MUSIC encoders):
@@ -554,20 +566,16 @@ If hover help stops appearing after a click in Chrome, a browser extension may b
 ## 5. Pocket Rave (phones and tablets)
 **Blueprints:** sheet 4, POCKET RAVE.
 
-On the website, phones and tablets in portrait get Pocket Rave; phones stay in Pocket Rave in landscape too. Tablets in landscape get the full app. Code, pop-out, orientation, TEMPO, the LIBRARY, FX, the message bar and PERFORM are only in the full app. Pocket Rave plays PLAY's deck, with its EQ and effects, and is touch only.
+On the website, a phone or tablet in portrait, a short window, or any window too small for the full page gets Pocket Rave; the full app shows whenever its page fits. Code, pop-out, TEMPO, FX drawers over the stage, the message bar and PERFORM are only in the full app. Pocket Rave plays PLAY's deck, with its EQ and effects, and is touch only.
 
 ### 5.1 Canvas view
-Pocket Rave opens on the **Canvas view**: the shader fills the window under the header. **Tap** the shader to play or pause. **Double-tap** it, or tap the ONEMANSHYO header, for the **Controls view**.
+Pocket Rave opens on the **Canvas view**: the shader fills the window under the header. **Tap** the shader to play or pause. **Double-tap** it, or tap the ONEMANSHYO header, for the **Controls view**. Pinch out for full screen. Double-tap or press and hold the artist name to rename it.
 
 ### 5.2 Controls view
-Under the tabs, full width, top to bottom: the **VISUAL** header with **orientation** and **REC**, the canvas (16:9), the **MUSIC** header with **PLAY NEXT · CONTINUOUS · SHUFFLE · EQ · FX · Settings**, the cover beside the waveform, the **MUSIC UNDERSTANDING** header, its lane buttons and roll, the status line (section · bar · BPM · key), the version line and PLUR. The view scrolls. There is no PLAY button: tap the canvas. Tap the ONEMANSHYO header to go back to the Canvas view.
+PLAY's own controls, in PLAY's order, under the **PLAY · ABOUT · LEARN** tabs: the **VISUAL** header and the canvas (16:9); the **MUSIC** header (PLAY NEXT · CONTINUOUS · SHUFFLE · AUTO MIX · SELECTA); the cover and waveform; the transport row (PLAY · CUE · LOOP, song position and time, EQ · FX · Settings); the full **LIBRARY**, with QUEUE, expand and every row control (3.1.2.7; its buttons wrap to two lines); and **MUSIC UNDERSTANDING** with all twelve lanes and PLAY's roll, playhead, orientation, zoom and SOLO (3.1.4). Every button is PLAY's own, so the state is the same in both. The view scrolls. Tap the ONEMANSHYO header to go back to the Canvas view.
+- **MUSIC UNDERSTANDING expand** (right end of its header): it grows up over the LIBRARY for a bigger roll; press it again, or Escape, to bring it back. Only one of the two expands at a time.
 - **Canvas:** tap to play or pause; double-tap to pick a `.wgsl` shader from your device.
-- **Orientation and REC:** PLAY's own buttons (3.1.3.4, 3.1.3.5): one setting for both.
-- **PLAY NEXT · CONTINUOUS · SHUFFLE · EQ · FX · Settings:** PLAY's own controls, in the same order, with the same dots; EQ, FX and Settings open over Music Understanding, one at a time; tap the lit button again, or go full frame, to close. With AUTO MIX on (turned on in PLAY), the waveform shows the mix zone as PLAY's does.
 - **Cover:** tap to show or hide the song info over the waveform; double-tap to pick an MP3 from your device.
-- **Waveform:** drag to move the playhead.
-- **Lane buttons:** colour only, for STRUCTURE (section, segment, phrase) and INSTRUMENTS (drum, bass, vocal, other). Tap one to solo it.
-- **Roll:** the same seven lanes, horizontal, scrolling with the playhead; the instrument lanes are lower than the structure lanes. Drag to scrub, tap a structure block to cue to its start, pinch to zoom.
 
 ### 5.3 Tabs and links
 ABOUT is in the tabs; LEARN opens the website.
@@ -582,9 +590,9 @@ Every message the bar shows, as worded in this release. NAME stands for a file, 
 
 | # | Control | Message |
 |---|---|---|
-| 6.1.1.1 | Brand | ONEMANSHYO vizzie app |
+| 6.1.1.1 | App tag | vizzie app |
 | 6.1.1.2 | Version | App version |
-| 6.1.1.3 | Tagline | Tagline on / off: scrolls across the top of the picture with SHOUT OUT · double-click = on / off · the red power light (top left) makes this and the header name editable: up to 75 characters each, this session |
+| 6.1.1.3 | Tagline | Tagline on / off: the banner button (GLOBAL row) turns it on / off; on, it scrolls left to right across the top of the picture · double-click or press and hold = edit (up to 75 characters, this session) |
 | 6.1.1.4 | PERFORM tab | PERFORM: two decks and the mixer |
 | 6.1.1.5 | PLAY tab | PLAY: music and visuals |
 | 6.1.1.6 | ABOUT tab | ABOUT |
@@ -593,6 +601,8 @@ Every message the bar shows, as worded in this release. NAME stands for a file, 
 | 6.1.1.9 | CREATE tab | CREATE: author a shader to its music |
 | 6.1.1.10 | HELP tab | HELP |
 | 6.1.1.11 | LET'S DO THIS header (HELP) | LET'S DO THIS |
+| 6.1.1.12 | Artist name | Artist name: double-click or press and hold = edit (up to 75 characters, this session) |
+| 6.1.1.13 | Banner button (PLAY and PERFORM GLOBAL rows) | Banner: the tagline across the top of the picture, left to right (on / off) · double-click or press and hold the tagline to edit it |
 
 #### 6.1.2 PERFORM: global strip
 
@@ -715,7 +725,7 @@ Mode buttons (6.1.5.4):
 | 6.1.7.3 | MUSIC UNDERSTANDING header | MUSIC UNDERSTANDING: the AMU lanes and buses (click = solo) and the piano roll |
 | 6.1.7.4 | TEMPO | TEMPO follows the song (its own tempo, as recorded) / TEMPO held by the SELECTA (Post-mix maximum change), until a track loads or the next mix / TEMPO set by hand: holds until a track loads (click, then Shift+↑↓ ±1 BPM, Shift+←→ ±0.01 BPM, or type + Enter · double-click = follow the song again) |
 | 6.1.7.5 | QUANT | as 6.1.2.4 |
-| 6.1.7.6 | Position | Arrangement position (bar.beat.sixteenth) |
+| 6.1.7.6 | Session position / session time | Session position (bar.beat.sixteenth): the master clock while music plays, across songs and mixes, until the page reloads / Session time (hh:mm:ss): while music plays, across songs and mixes, until the page reloads |
 | 6.1.7.7 | PLAY, CUE, LOOP, Music Visual Pair, SOLO | as 6.1.3.8 to 6.1.3.11, 6.1.3.4 |
 | 6.1.7.8 | Stage | Stage: the shader (double-tap = load a .wgsl · drop files anywhere: into the LIBRARY) |
 | 6.1.7.9 | Cover | Cover (tap = song info · double-tap = load an MP3) |
@@ -752,7 +762,12 @@ Mode buttons (6.1.5.4):
 | 6.1.7.35 | Visual SHUFFLE | Visual SHUFFLE: the visual list in its own random order |
 | 6.1.7.36 | LIBRARY expand | LIBRARY: expand down over Music Understanding (more rows, e.g. for pairing) / LIBRARY: back to its place (or Esc) |
 | 6.1.7.37 | Add files | Add files: MP3, AMU .json, .wgsl, cover image, .m3u8 playlist, .omsset, .zip (the same as a drop) |
-| 6.1.7.38 | SELECTA knob | MIX POINT: which section line the mix sits on: before the last full section, or one or two sections earlier · drag up / down, or click = next, Shift+click = back, wheel or arrows step, double-click = default (MIX LENGTH, TEMPO AFTER MIX, MODE: each with its own line) |
+| 6.1.7.38 | SELECTA knob | MIX POINT: where the mix starts: the start of the song's last section, segment or phrase (1), or 2 to 8 of them back from the end · click the box = SECT, SEG or PHR · drag up / down, or click = next, Shift+click = back, wheel or arrows step, double-click = default (MIX LENGTH, TEMPO AFTER MIX, VIS MODE, VIS FREQ, VIS DUR: each with its own line) |
+| 6.1.7.39 | Song position / song time | Song position (bar.beat.sixteenth) / Song time (hh:mm:ss) |
+| 6.1.7.40 | Add folder | Add a folder: everything in it, subfolders too, the same as dropping the folder (not on iPad or iPhone, where Safari cannot pick a folder) |
+| 6.1.7.41 | QUEUE | QUEUE: a list you build here: drag a song or a shader onto QUEUE or into it (on iPad and iPhone: hold, then drag); drag rows to reorder; swipe left or Delete = remove; a row dragged out stays; it plays and saves as any set; a reload empties it |
+| 6.1.7.42 | Playhead button | Piano roll playhead (PLAY, horizontal): off = fixed in the middle, the song scrolls; on = the whole song across the roll at 100%, the playhead travels; zoomed in, the roll pages with the playhead |
+| 6.1.7.43 | MUSIC UNDERSTANDING expand (Pocket Rave) | MUSIC UNDERSTANDING: expand up over the LIBRARY (again or Esc = back) |
 
 #### 6.1.8 CREATE
 
@@ -816,7 +831,7 @@ The help after the value is the shader's own, from its declaration; without it t
 | 6.2.19 | Orientation | Orientation 16:9 |
 | 6.2.20 | Pop Out | Visual popped out, double-click it for fullscreen / OUT popped out, double-click it for fullscreen |
 | 6.2.21 | REC saved | Recording saved (MP4) / Recording saved (WebM) / Chip rendered · recording saved |
-| 6.2.22 | End of track | End of track, playhead reset |
+| 6.2.22 | End of track / list | End of track / End of the list |
 | 6.2.23 | Shader loaded | Loaded NAME |
 | 6.2.24 | MP3 loading | Loading NAME … / Loaded NAME · AMU driving the visual |
 | 6.2.25 | AMU loaded | Loaded AMU NAME · N BPM · N sections · N bars |
@@ -841,7 +856,7 @@ The help after the value is the shader's own, from its declaration; without it t
 | 6.2.44 | Setting, colour | NAME #RRGGBB (Deck B: NAME #RRGGBB on PERFORM) |
 | 6.2.45 | Export | Exported NAME_V12.wgsl to Downloads (Deck B: Exported … on PERFORM) |
 | 6.2.46 | Code view line | applied (PLAY and CREATE: applied (preview only)) / error, see stage / copied / copy failed / exported |
-| 6.2.47 | Library cleared (X) | Library cleared · the decks keep what they have |
+| 6.2.47 | Library cleared (X) | Library cleared · PLAY is back on Chippy · PERFORM's decks keep what they have |
 | 6.2.48 | CUE | Deck A: CUE · the start · QUANT 1/4 (playing) / Deck A: CUE · the start (paused) |
 | 6.2.49 | Song switch | Deck A: Loading NAME … (switches on QUANT) / Deck A: NAME on the next 1/4 / Deck A: Playing NAME |
 | 6.2.50 | Song switch cancelled (PLAY) | Deck A: Switch cancelled · the song plays on |
@@ -900,7 +915,19 @@ The help after the value is the shader's own, from its declaration; without it t
 | 6.2.103 | CHIPPY dice | CHIPPY: new seed N · same AMU · on the next bar |
 | 6.2.104 | Song link | Song NAME ready · tap to play |
 | 6.2.105 | Shader link | Shader NAME ready |
-| 6.2.106 | Example song source | Ain't No Trick: streaming from jsDelivr (the site is blocked here) / Ain't No Trick: not reachable here (site and jsDelivr blocked), AMU only |
+| 6.2.106 | QUEUE | QUEUE: added NAME (N rows, paired shaders included) · N queued / QUEUE: moved N rows / QUEUE: removed NAME · N queued / QUEUE: NAME already queued |
+| 6.2.107 | SETS remove | SETS: removed NAME · its songs stay in the LIBRARY / SETS: removed N sets · their songs stay in the LIBRARY |
+| 6.2.108 | Selection | N rows selected / Selection cleared |
+| 6.2.109 | Pick cleared | Pick cleared · REC records from the playhead |
+| 6.2.110 | Full screen | Full screen · pinch in, tap or Esc = back / Full screen off |
+| 6.2.111 | Playhead button | Piano roll playhead on: the whole song across the roll, the playhead travels / Piano roll playhead off: fixed in the middle, the song scrolls |
+| 6.2.112 | MUSIC UNDERSTANDING expand | MUSIC UNDERSTANDING expanded / MUSIC UNDERSTANDING back |
+| 6.2.113 | LIBRARY expand | LIBRARY expanded / LIBRARY back |
+| 6.2.114 | On QUANT (SHOUT OUT) | On the next 1/4 (the QUANT value set) |
+| 6.2.115 | Tagline | Tagline on / Tagline off |
+| 6.2.116 | Pack download (website) | Pack NAME: fetching N of M · FILE / Pack saved: NAME.zip · the set, N songs with their AMUs, N shaders (· not on the site: FILES) |
+| 6.2.117 | REC storage | Storage getting low: REC will stop before it runs out / Recording stopped: storage almost full. Saved to Downloads / Recovered recording saved to Downloads |
+| 6.2.118 | SELECTA knob | SELECTA · MIX POINT: −N SECT (from the next mix) (and each knob's own value) |
 | 6.2.98 | LIBRARY expand | LIBRARY expanded / LIBRARY back |
 | 6.2.99 | Visuals on their own list | Visuals on their own list (LIBRARY order) / (LIBRARY order, shuffled) |
 | 6.2.100 | Visual PLAY NEXT | Visual PLAY NEXT: NAME / Visual PLAY NEXT: no other shader in the LIBRARY |
@@ -930,7 +957,7 @@ A visual button pressed while FOLLOW is on adds 'Visuals on their own list · ' 
 | 6.3.14 | Settings line skipped | Settings: line N · NAME: reason, for each line that does not fit, joined by " · " ("Deck B: " in front on PERFORM). Reasons: name; settings[N].c; N is 0 to 15; a number is .x, .y, .z or .w; a colour is .xyz or .yzw; min max step default; color r g b; min below max; step above 0; default from min to max; name used twice; place used twice |
 | 6.3.15 | Settings over the rack | Settings: N beyond the 32 slots not shown |
 | 6.3.16 | DECK LOCK | Deck A is LOCKED while it plays: unlock it (lock icon) to load a song (shaders load any time) |
-| 6.3.17 | Save OMS set | Save OMS set: apply a set or pair a song first |
+| 6.3.17 | Save OMS set | Save OMS set: no songs in the list to save |
 | 6.3.18 | Set file not loaded | Set file NAME: not schema 2, not loaded |
 | 6.3.19 | Link, no match | Link: no set named NAME on this site / Link: no song named NAME on this site / Link: no shader named NAME on this site |
 | 6.3.20 | SELECTA recording refused | SELECTA recording: turn AUTO MIX on first (it records the AUTO MIX transitions) |
@@ -992,11 +1019,11 @@ The keys work on PLAY, PERFORM and CREATE, on the website and off it; Pocket Rav
 | 7.46 | D or → | LIBRARY list | Load the row on Deck B (PLAY: on the deck) |
 | 7.47 | Enter | LIBRARY list, PLAY | Load the row, as its double-click (a track plays from the start) |
 | 7.48 | Enter | LIBRARY set row | Apply the set / turn it off |
-| 7.49 | Delete (Mac: delete) | LIBRARY list | Remove the row from the library (not a set row) |
-| 7.50 | A / D or ← / → | LIBRARY header | Along the buttons (ALL, MUSIC, VISUALS, SETS, save, X; PLAY: ALL, MUSIC, VISUALS, SETS, expand, add files, Music Visual Pair, save, X) |
+| 7.49 | Delete (Mac: delete) | LIBRARY list | Remove the row or the selection: in the QUEUE from the QUEUE, in SETS from SETS (its songs stay), else from the LIBRARY |
+| 7.50 | A / D or ← / → | LIBRARY header | Along the buttons (ALL, MUSIC, VISUALS, SETS, QUEUE, save, X; PLAY: ALL, MUSIC, VISUALS, SETS, QUEUE, expand, add files, add folder, Music Visual Pair, save, X) |
 | 7.51 | S or ↓ | LIBRARY header | Down into the list |
-| 7.52 | Enter | Header name or tagline (after a power light tap) | Keep it |
-| 7.53 | Escape | Header name or tagline | Cancel |
+| 7.52 | Enter | Artist name or tagline (while editing) | Keep it |
+| 7.53 | Escape | Artist name or tagline (while editing) | Cancel |
 | 7.54 | ↑ / ↓ or Shift+↑ / ↓ | Settings value box, a number | ± one step |
 | 7.55 | type + Enter | Settings value box | Set the value (a number, or a hex for a colour) |
 | 7.56 | Escape | Settings value box | Leave the box |
@@ -1011,6 +1038,12 @@ The keys work on PLAY, PERFORM and CREATE, on the website and off it; Pocket Rav
 | 7.65 | Shift+Enter | FX button (PLAY) | Every effect to neutral |
 | 7.66 | ↑ / → or ↓ / ← | SELECTA knob (PLAY) | Next / previous step, from the next mix |
 | 7.67 | Escape | PLAY, LIBRARY expanded | Bring the list back |
+| 7.68 | Shift+click (mouse) | LIBRARY row | Select the range from the last clicked row |
+| 7.69 | Cmd+click (Ctrl+click on Windows) | LIBRARY row | Add or take out one row |
+| 7.70 | Escape | LIBRARY, rows selected | Clear the selection |
+| 7.71 | Escape | PLAY, a block picked (stopped) | Clear the pick |
+| 7.72 | Escape | Full screen | Back to the stage |
+| 7.73 | Escape | Pocket Rave, MUSIC UNDERSTANDING expanded | Bring it back |
 
 PERFORM's deck headers (lock, MASTER, Code, Settings) are mouse only: the keys pass them by, but with a Settings drawer open the next key from its button goes into the drawer. On PLAY they are in the flow. The Settings drawer's value boxes are fields.
 
@@ -1027,10 +1060,10 @@ In this order: tags, then the final name, then the AMU.
 3. **The AMU, with Sozo Sidecar V2,** on the song's final name. Run it from the song's folder with the bare file name: `sozo-sidecar "<song>.mp3" > "<song>_sozo_v2_AMU.json"`. When the BPM is not known yet, two passes: analyse to a temporary file and read `rhythm.bpm`, rename the song with that BPM, then analyse the renamed song for the final sidecar. Check that the sidecar's `file` field is the song's exact file name. A new name or a new format means a new sidecar. The song's BPM, key, length, beats and sections in Vizzie all come from the sidecar: without one, the song does not load.
 4. **Cover:** embedded in the MP3, or a square image with the song's file name (`.png`, `.jpg`, `.webp`, `.gif`).
 5. **Shaders** (`.wgsl`) from the authoring template (9). A shader can go up on its own. To publish songs as a set with their visuals, add a set file (`.omsset`, OMS set schema version 2); a partial set is fine.
-6. **One folder per release** holding all of it, for example `YOPACK-0008_DrumAndBass/`.
+6. **One folder per release** holding all of it, for example `SET-0008_DrumAndBassRewind/`.
 
 ### 8.2 Publish with Beam Me Up
-Beam Me Up is the one way content reaches the Vizzie website. To publish, put the prepped folder in the published folder (`Library/Yodega/YoPacks/15_Published/`) and run Beam Me Up; to remove, take the folder out and run it again. Each run:
+Beam Me Up is the one way content reaches the Vizzie website. To publish, put the prepped folder in the published folder (the folder Beam Me Up is given) and run Beam Me Up; to remove, take the folder out and run it again. Each run:
 - checks every file against what Vizzie loads (a song with its AMU, an AMU that pairs with a song, a square cover with a song, a Vizzie shader, a schema 2 set file); a refused file is named with the reason and does not go up;
 - makes the website's content folder equal to the published folder: new content goes up, removed content comes down;
 - writes the website's list (`beammeup_index.json`) and a page for every set, song and shader;
@@ -1044,7 +1077,7 @@ Running it again with nothing changed publishes nothing and checks the website a
 | A song | `vizzie.onemanshyo.com/?song=<song file name>` | the song with its visual |
 | A shader | `vizzie.onemanshyo.com/?shader=<shader name>` | the shader on the stage |
 
-Each also has its own page, for example `vizzie.onemanshyo.com/yodega/YoPacks/YOPACK-0008_DrumAndBass/` for a set; bookmarks and shared links show its name. The first tap plays (a browser rule). A name that is not on the website shows 'Link: no set (song, shader) named NAME on this site'.
+Each also has its own page, for example `vizzie.onemanshyo.com/yodega/YoPacks/<set folder>/` for a set; bookmarks and shared links show its name. The first tap plays (a browser rule). A name that is not on the website shows 'Link: no set (song, shader) named NAME on this site'.
 
 ---
 
