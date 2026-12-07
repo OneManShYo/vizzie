@@ -536,6 +536,7 @@ html.pr-on #prSafeTop.tap, html.pr-auto #prSafeTop.tap{ cursor:pointer; }
 #prVisMod > .pra-hdr, #prVisMod > .pra-visual:not(.asp-sq):not(.asp-vert){ margin-left:0; margin-right:0; } #pocketRave.pr-canvas #prVisMod{ margin:0; padding:0; border-width:0; border-radius:0; gap:0; }
 #prMusMod{ display:flex; flex-direction:column; gap:10px; border:1px solid #2a2a2a; border-radius:6px; padding:8px; } #prMusMod > .sec-hdr{ margin:0; }
 #prVisMod .sec-hdr > .rule, #prMusMod > .sec-hdr > .rule{ display:none; } #prVisMod .sec-hdr > .txt, #prMusMod > .sec-hdr > .txt{ margin-right:auto; }
+#prPlayParts #labMini .amu-cell .lab-lane{ font-size:0 !important; line-height:0; height:14px; box-sizing:border-box; padding:4px 0 !important; background-clip:content-box !important; border-color:transparent !important; border-radius:2px; }   /* V1.8.01b: chips as bars (no words), a 6px bar in a 14px tap */ #prPlayParts #labMini .amu-cell .lab-lane:not(.lane-key){ background-color:currentColor !important; }   /* solid in its colour; the soloed one keeps its solid fill, the others dim */
 #prPlayParts #labLibSec > .sec-hdr{ display:flex; align-items:center; gap:6px; flex-wrap:nowrap; } #prPlayParts #labLibSec > .sec-hdr > .rule{ display:none; }   /* V1.8.01a: the filter row in the LIBRARY header (Pocket Rave) */
 #prPlayParts #labLibSec > .sec-hdr > .pf-libfrow{ margin-left:auto; flex:1 1 0; min-width:0; flex-wrap:wrap; justify-content:flex-end; gap:4px; row-gap:4px; } #prPlayParts #labLibSec > .sec-hdr > .pf-libfrow > *{ order:10; margin-left:0 !important; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=A]{ order:1; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=M]{ order:2; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=V]{ order:3; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=S]{ order:4; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=Q]{ order:5; }
 #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s]{ font-size:0; letter-spacing:0; padding-left:0; padding-right:0; min-width:24px; justify-content:center; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s]::after{ content:attr(data-s); font-size:10px; letter-spacing:0; }
@@ -3570,8 +3571,8 @@ function buildLanes(d,box,o={}){
 function paintLanes(d,cells){ const anyKey=d.solo.anyOn();
   cells.forEach(({L,chip:e,el,kctx})=>{ const c=hx(L.col);
     if(el){ el.classList.toggle('dim',anyKey&&!d.solo.on(L.id)); el.classList.toggle('key',d.solo.isLaneKey(L.id)); }
-    if(d.solo.isLaneKey(L.id)){ e.style.background=L.col; e.style.color='#0a0a0a'; e.style.fontWeight='700'; e.style.borderColor=L.col; }
-    else { e.style.background='rgba('+c.r+','+c.g+','+c.b+',0.16)'; e.style.color='rgba('+c.r+','+c.g+','+c.b+',0.95)'; e.style.fontWeight='600'; e.style.borderColor='rgba('+c.r+','+c.g+','+c.b+',0.55)'; }
+    if(d.solo.isLaneKey(L.id)){ e.classList.add('lane-key'); e.style.background=L.col; e.style.color='#0a0a0a'; e.style.fontWeight='700'; e.style.borderColor=L.col; }
+    else { e.classList.remove('lane-key'); e.style.background='rgba('+c.r+','+c.g+','+c.b+',0.16)'; e.style.color='rgba('+c.r+','+c.g+','+c.b+',0.95)'; e.style.fontWeight='600'; e.style.borderColor='rgba('+c.r+','+c.g+','+c.b+',0.55)'; }
     e.classList.toggle('dim',anyKey&&!d.solo.on(L.id)); if(kctx) knobPaint(kctx,L.col,d.knob[L.id]); }); }
 function knobPaint(g,col,v){   // one lane knob on an 88 x 88 canvas: v 0..1
   const W=88,H=88,cx=W/2,cy=H/2,r=32; g.clearRect(0,0,W,H);
