@@ -532,6 +532,10 @@ html.pr-on #prSafeTop.tap, html.pr-auto #prSafeTop.tap{ cursor:pointer; }
 #prPlayParts .pf-libfrow{ flex-wrap:wrap; row-gap:6px; }
 #prPlayParts #labMuSec{ border:1px solid #2a2a2a; border-radius:6px; padding:8px; box-sizing:border-box; } #prPlayParts #labMuSec .mu-body{ padding:6px 0 0; }   /* V1.8.01b: MUSIC UNDERSTANDING in a module line, as the LIBRARY (Pocket Rave) */
 #prPlayParts #labMuSec .sec-hdr{ flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:4px; row-gap:4px; } #prPlayParts #labMuSec .sec-hdr > .rule{ display:none; } #prPlayParts #labMuSec .sec-hdr > .txt{ margin-right:auto; } #prPlayParts #labMuSec .sec-hdr > .mu-ctl{ flex-shrink:0; margin-left:0 !important; margin-right:0 !important; }   /* its controls wrap inside the line, right-aligned */
+#prVisMod{ display:flex; flex-direction:column; gap:10px; margin:0 8px; border:1px solid #2a2a2a; border-radius:6px; padding:8px; transition:margin .35s ease, padding .35s ease, border-width .35s ease, border-radius .35s ease, gap .35s ease; }   /* V1.8.01b: VISUAL and MUSIC in module lines, as the LIBRARY (Pocket Rave) */
+#prVisMod > .pra-hdr, #prVisMod > .pra-visual:not(.asp-sq):not(.asp-vert){ margin-left:0; margin-right:0; } #pocketRave.pr-canvas #prVisMod{ margin:0; padding:0; border-width:0; border-radius:0; gap:0; }
+#prMusMod{ display:flex; flex-direction:column; gap:10px; border:1px solid #2a2a2a; border-radius:6px; padding:8px; } #prMusMod > .sec-hdr{ margin:0; }
+#prVisMod .sec-hdr > .rule, #prMusMod > .sec-hdr > .rule{ display:none; } #prVisMod .sec-hdr > .txt, #prMusMod > .sec-hdr > .txt{ margin-right:auto; }
 #prPlayParts #labLibSec > .sec-hdr{ display:flex; align-items:center; gap:6px; flex-wrap:nowrap; } #prPlayParts #labLibSec > .sec-hdr > .rule{ display:none; }   /* V1.8.01a: the filter row in the LIBRARY header (Pocket Rave) */
 #prPlayParts #labLibSec > .sec-hdr > .pf-libfrow{ margin-left:auto; flex:1 1 0; min-width:0; flex-wrap:wrap; justify-content:flex-end; gap:4px; row-gap:4px; } #prPlayParts #labLibSec > .sec-hdr > .pf-libfrow > *{ order:10; margin-left:0 !important; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=A]{ order:1; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=M]{ order:2; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=V]{ order:3; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=S]{ order:4; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s=Q]{ order:5; }
 #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s]{ font-size:0; letter-spacing:0; padding-left:0; padding-right:0; min-width:24px; justify-content:center; } #prPlayParts #labLibSec > .sec-hdr .pf-libf[data-s]::after{ content:attr(data-s); font-size:10px; letter-spacing:0; }
@@ -705,8 +709,8 @@ html:not(.author-on) #songInfo{ top:2px; bottom:2px; right:2px; }   /* PUBLIC: t
     <div class="pr-tab" id="prTabLearn" onclick="openLearn()">LEARN</div>
   </div>
   <div class="pr-panel" id="prMusic">
-    <div class="pra-x pra-hdr"><div class="sec-hdr"><span class="bar" style="background:#00d4ff"></span><span class="txt" style="color:#00d4ff">Visual</span><span class="rule"></span><button id="prSetBtn" class="btn" style="display:none;">Settings</button><button id="prAspBtn" class="bgtoggle"><span class="ori-h"></span><span class="ori-s"></span><span class="ori-v"></span></button><button id="prRecBtn"><svg viewBox="0 0 24 24" width="12" height="12" style="display:block"><circle cx="12" cy="12" r="6" fill="currentColor"/></svg></button></div></div>
-    <input type="file" id="prShaderIn" style="display:none"><div class="pra-visual" id="prPlay"></div>
+    <div class="pra-mod" id="prVisMod"><div class="pra-x pra-hdr"><div class="sec-hdr"><span class="bar" style="background:#00d4ff"></span><span class="txt" style="color:#00d4ff">Visual</span><span class="rule"></span><button id="prSetBtn" class="btn" style="display:none;">Settings</button><button id="prAspBtn" class="bgtoggle"><span class="ori-h"></span><span class="ori-s"></span><span class="ori-v"></span></button><button id="prRecBtn"><svg viewBox="0 0 24 24" width="12" height="12" style="display:block"><circle cx="12" cy="12" r="6" fill="currentColor"/></svg></button></div></div>
+    <input type="file" id="prShaderIn" style="display:none"><div class="pra-visual" id="prPlay"></div></div>
     <div class="pra-x pra-hdr"><div class="sec-hdr"><span class="bar" style="background:#00d4ff"></span><span class="txt" style="color:#00d4ff">Music</span><span class="rule"></span></div></div>
     <input type="file" id="prAudioIn" accept="audio/*,.json,application/json" style="display:none">
     <div class="pra-mrow" id="prInfo">
@@ -6088,7 +6092,7 @@ showMessage(window.__amMsg='AUTO MIX: '+trackLabel(e)+' comes in at bar '+me.bar
   libSec.innerHTML='<div class="sec-hdr"><span class="bar" style="background:#00d4ff"></span><span class="txt" style="color:#00d4ff">Library</span><span class="rule"></span></div>'; libSec.appendChild(L.pan);
   const crView=window.__crLibView=libView(box,{decks:[DK], keys:' (W S or ↑↓ · Enter, A D, ←→ or double-click load · Delete)', help:'LIBRARY · drop files: MP3, AMU .json, .wgsl, cover image, .m3u8 playlist, .omsset, .zip', qhelp:'QUEUE: drop an .m3u8 playlist anywhere'});
 
-  const place=win=>{ if(prActive()){ const pm=document.getElementById('prMusic'), hs=pm&&pm.querySelectorAll(':scope > .pra-hdr'), rb=document.getElementById('prRollBox'); if(!pm||!hs||hs.length<3||!rb) return;   // V1.4.19a (BLOG0351): Pocket Rave: over Music Understanding (its header, lanes and roll)
+  const place=win=>{ if(prActive()){ const pm=document.getElementById('prMusic'), hs=pm&&pm.querySelectorAll(':scope > .pra-hdr, :scope > .pra-mod > .pra-hdr'), rb=document.getElementById('prRollBox'); if(!pm||!hs||hs.length<3||!rb) return;   // V1.4.19a (BLOG0351): Pocket Rave: over Music Understanding (its header, lanes and roll)
       if(win.parentNode!==pm){ if(getComputedStyle(pm).position==='static') pm.style.position='relative'; pm.appendChild(win); }
       const m=pm.getBoundingClientRect(), a=hs[2].getBoundingClientRect(), z=rb.getBoundingClientRect();
       win.style.top=(a.top-m.top+pm.scrollTop)+'px'; win.style.left=(z.left-m.left)+'px'; win.style.width=z.width+'px'; win.style.height=Math.max(0,z.bottom-a.top)+'px'; return; }
@@ -6697,15 +6701,19 @@ window.prTab=function(name){
  //   CONTINUOUS, SHUFFLE, AUTO MIX, SELECTA), the music row (cover, waveform), PLAY's transport row, PLAY's LIBRARY (every control, its expand), MUSIC UNDERSTANDING (PLAY's header and
  //   roll controls, all 12 lanes, PLAY's roll), then the status lines. The parts move in while Pocket Rave is on screen (PLAY) and back when it leaves; Pocket Rave's own copies are hidden.
  { const pm=document.getElementById('prMusic'), parts=document.createElement('div'); parts.id='prPlayParts';
-   const hdrs=pm.querySelectorAll(':scope > .pra-hdr'); [hdrs[1],hdrs[2],pm.querySelector(':scope > .pra-mrow'),pm.querySelector(':scope > .pra-lanes'),pm.querySelector(':scope > .pra-roll')].forEach(e=>{ if(e) e.classList.add('pr-old'); });
+   const hdrs=pm.querySelectorAll(':scope > .pra-hdr, :scope > .pra-mod > .pra-hdr'); [hdrs[1],hdrs[2],pm.querySelector(':scope > .pra-mrow'),pm.querySelector(':scope > .pra-lanes'),pm.querySelector(':scope > .pra-roll')].forEach(e=>{ if(e) e.classList.add('pr-old'); });
    pm.insertBefore(parts,pm.querySelector(':scope > .pra-status'));
    const nodes=()=>{ const v=document.getElementById('labVisTxt'); return [v&&v.closest('.sec-hdr'),document.getElementById('labMusic'),document.getElementById('labTransportHold'),document.getElementById('labLibSec'),document.getElementById('labMuSec')].filter(Boolean); };
    let on=false;
    window.__prParts=want=>{ want=!!want&&!!document.getElementById('labMuSec')&&document.getElementById('labMuSec').isConnected||(want&&on); if(want===on) return;
-     if(want){ mxPlace(); if(window.__libX) window.__libX(false); nodes().forEach(n=>{ if(!n._prHome){ n._prHome=document.createComment('pr-home'); } if(n.parentNode!==parts){ n.parentNode.insertBefore(n._prHome,n); parts.appendChild(n); } }); on=true; pr.classList.add('pr-asplay'); }
-     else { muX(false,true); if(window.__libX) window.__libX(false); nodes().forEach(n=>{ if(n.parentNode===parts&&n._prHome&&n._prHome.parentNode){ n._prHome.parentNode.insertBefore(n,n._prHome); n._prHome.remove(); } }); on=false; pr.classList.remove('pr-asplay'); const m=document.getElementById('labMini'); if(m) m.style.height=''; requestAnimationFrame(()=>{ if(LAYOUT&&LAYOUT.fitMu) LAYOUT.fitMu(); }); }
+     if(want){ mxPlace(); if(window.__libX) window.__libX(false); nodes().forEach(n=>{ if(!n._prHome){ n._prHome=document.createComment('pr-home'); } if(n.parentNode!==parts){ n.parentNode.insertBefore(n._prHome,n); parts.appendChild(n); } }); on=true; mmWrap(true); pr.classList.add('pr-asplay'); }
+     else { mmWrap(false); muX(false,true); if(window.__libX) window.__libX(false); nodes().forEach(n=>{ if(n.parentNode===parts&&n._prHome&&n._prHome.parentNode){ n._prHome.parentNode.insertBefore(n,n._prHome); n._prHome.remove(); } }); on=false; pr.classList.remove('pr-asplay'); const m=document.getElementById('labMini'); if(m) m.style.height=''; requestAnimationFrame(()=>{ if(LAYOUT&&LAYOUT.fitMu) LAYOUT.fitMu(); }); }
      lhMove(on); if(window.__bindHelp) window.__bindHelp(parts); };
    /* V1.8.01a (Wes): in Pocket Rave the LIBRARY's filter row moves into its section header, the five filters shown as letters (A M V S Q, the full name in the message bar) */
+   /* V1.8.01b (Wes): MUSIC's header, deck row and transport in one module line (#prMusMod) while in Pocket Rave; unwrapped before the parts go home */
+   function mmWrap(v){ const P=document.getElementById('prPlayParts'); if(!P) return; let W=document.getElementById('prMusMod'); const v0=document.getElementById('labVisTxt'), ks=[v0&&v0.closest('.sec-hdr'),document.getElementById('labMusic'),document.getElementById('labTransportHold')].filter(k=>k&&(k.parentNode===P||(W&&k.parentNode===W)));
+     if(v){ if(!ks.length) return; if(!W){ W=document.createElement('div'); W.id='prMusMod'; W.className='pra-mod'; } if(W.parentNode!==P) P.insertBefore(W,ks[0]); ks.forEach(k=>W.appendChild(k)); }
+     else if(W&&W.parentNode===P){ ks.forEach(k=>{ if(k.parentNode===W) P.insertBefore(k,W); }); W.remove(); } }
    function lhMove(v){ const L=document.getElementById('labLibSec'); if(!L) return; const hd=L.querySelector(':scope > .sec-hdr'), fr=L.querySelector('.pf-libfrow'); if(!hd||!fr) return;
      if(v){ const S={ALL:'A',MUSIC:'M',VISUALS:'V',SETS:'S',QUEUE:'Q'}; fr.querySelectorAll('.pf-libf').forEach(b=>{ const k=b.textContent.trim().toUpperCase(); if(S[k]) b.dataset.s=S[k]; });
        if(!fr._lhHome) fr._lhHome=document.createComment('lib-frow'); if(fr.parentNode!==hd){ fr.parentNode.insertBefore(fr._lhHome,fr); hd.appendChild(fr); } }
@@ -6784,7 +6792,7 @@ window.prTab=function(name){
   rec.addEventListener('click',()=>lr.click());   // REC: PLAY's own (one state)
   const asp=$('prAspBtn'), la=$('labAspectBtn'); asp.addEventListener('click',()=>la.click()); asp.dataset.msg='Orientation 16:9 / 1:1 / 9:16';   // V1.4.19a (BLOG0351, Wes): PLAY's orientation (one state)
   const MB=[];   // V1.4.19a (BLOG0351, Wes): the MUSIC header: PLAY NEXT · CONTINUOUS · SHUFFLE · EQ · FX · gear, PLAY's order; each presses PLAY's button, so PLAY's code runs
-  { const mh=pr.querySelectorAll('#prMusic > .pra-hdr')[1].querySelector('.sec-hdr');
+  { const mh=pr.querySelectorAll('#prMusic > .pra-hdr, #prMusic > .pra-mod > .pra-hdr')[1].querySelector('.sec-hdr');
     ['labNextBtn','labContBtn','labShufBtn','labEqBtn','labFxBtn','labSetGear'].forEach(id=>{ const src=$(id); if(!src) return; const b=document.createElement('button'); b.id='pr'+id.slice(3); b.className='btn loop pr-mbtn'+(src.classList.contains('cr-ptog')?' pr-mico':''); b.innerHTML=src.innerHTML; b.dataset.msg=src.dataset.msg||''; if(src.getAttribute('aria-label')) b.setAttribute('aria-label',src.getAttribute('aria-label'));
       b.addEventListener('click',e=>{ e.stopPropagation(); src.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,shiftKey:e.shiftKey})); });
       mh.appendChild(b); MB.push([b,src]); });
