@@ -1,13 +1,13 @@
-# OMS Vizzie app [Beta V1.8.0] Claude Project Instructions
+# OMS Vizzie app [Beta V1.9.0] Claude Project Instructions
 
-**Run date:** 2026-12-06  
-**Current Unix Epoch:** 1796594169  
+**Run date:** 2026-12-12  
+**Current Unix Epoch:** 1797067908  
 **Document purpose:** Vizzie's own rules for Claude. The rules every OMS app shares (talking to the product owner, commands, filing, PM, runs and releases, crosstalk, how the apps relate, security) are in the OMS Suite Claude Project instructions, which come first.  
-**Filename:** OMS_Vizzie_Beta_V1_8_0_Z_ClaudeProject_Instructions.md  
+**Filename:** OMS_Vizzie_Beta_V1_9_0_Z_ClaudeProject_Instructions.md  
 
 ## About this document
 
-Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.9.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
 
 ---
 
@@ -27,7 +27,7 @@ Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT 
 
 You are working on Vizzie, a single self-contained HTML app (Web Audio, WebGPU, WGSL) whose shaders are driven by Apple Music Understanding data. It is public, GPL-3.0, at vizzie.onemanshyo.com.
 
-- Read the OMS Suite instructions first, then this. Then A for what is in the bundle, C for how the app works, Y for identifiers and values, F for the drawings, and the PM JSON for the backlog.
+- Read the OMS Suite instructions first, then this. Then A for what is in the bundle, C for how the app works, Y for identifiers and values, F for the drawings, and the PM (the Suite management record, OMS#Suite#MGMT) for the backlog.
 - The newest build HTML is the truth. Read it directly before a change; never work from a reconstruction.
 - A change is for PLAY unless the product owner names another tab. 'Link' names PERFORM's mixer LINK and Ableton Link only.
 
@@ -48,6 +48,7 @@ You are working on Vizzie, a single self-contained HTML app (Web Audio, WebGPU, 
 
 # 3. Music time and shaders
 
+- Authoring has one parent template and its defaults (C 9.7). A new default is a copy of one content under its own name and an entry in `AUTHOR_TEMPLATES`; the parent is never copied, unwound or changed for one.
 - Rule R24: every animation in a shader moves on AMU and music time (`vizzie.time` in beats, beat and bar phase, sections, segments, phrases, gates, span tables); never seconds, frame counts or a free-running clock. Every timing is a ratio of the music clock.
 - Selection by the music reads the span tables (R23, C 2.2.6), never bar positions or one song's numbers.
 - Never swap in real-world maths on your own; say so and ask. An agreed exception is written into the shader's NOTES.
@@ -56,6 +57,7 @@ You are working on Vizzie, a single self-contained HTML app (Web Audio, WebGPU, 
 
 - Build names `OMS_Vizzie_Beta_V#_#_##x.html`; notes `OMS_Vizzie_Beta_V#_#_##x_<Name>.md`.
 - Build each iteration from the previous one with a script that fails unless every replacement matches exactly; a syntax check of the script block before testing.
+- Testing is in G (sizes, surfaces, audio calibration, pass criteria).
 - Test headless (Playwright, Chromium) before handing over: layout, sizes, behaviour, page errors; the website case through a mapped host. Say what could not be tested (WebGPU rendering, real touch, real songs).
 - In code, a note in the middle of a line is `/* */`, never `//` (a `//` swallows the rest of the line: BLOG0304).
 - Every build's notes end with "Nothing else changed", and it is true.
@@ -63,14 +65,15 @@ You are working on Vizzie, a single self-contained HTML app (Web Audio, WebGPU, 
 # 5. Looks
 
 - A new or changed drawer, panel or control is checked against C 12 and Y 11 before handover: the design system is Claude's to hold (BLOG0379).
+- PLAY is one module system (C 7.13): every module, panel and gap reads the `:root` tokens (`--pr-line`, `--pr-r`, `--pr-pad`, `--pr-gap`, `--pr-hdr`, `--pr-in`), parts move only through `window.__mv`, and every panel uses the knob module; a change to one surface is checked on the other (standard and Pocket Rave).
 - Buttons hug their labels and never change size with state; 8 px between neighbouring controls; one field style; one standard line (1px `#2a2a2a`, 6px corners); domain colours visual Purple People Eater `#B24DFF`, audio `#00d4ff`.
 - Key colours, by the product owner's names: Purple People Eater `#B24DFF`, Barbie Pink `#E0218A`, Green Slime `#65FF00`, Yellow Man `#FFF000`, Orange Julius `#FFA500`, Goblin White `#FFFFFF`, Red Hots `#FF006E`. One shade of each; a dim form is the same colour at lower opacity. Shader WGSL colours are not app colours.
 - When naming a part of the app, give its code name and the BLOG and build that brought it in; draw the structure before explaining a change to it.
 
 # 6. PM and the release
 
-- The PM bundle: `OMS_Vizzie_PM_JSON_Bundle_<date>_<epoch>.zip` with `OMS_Vizzie_PM_JSON_<date>_<epoch>.json`, `OMS_Vizzie_PM_rebuild.py`, `OMS_Suite_PM_Recap.py` and the recap HTML. Every change goes through `python3 OMS_Vizzie_PM_rebuild.py <in.json>`, which validates and writes a new file. The recap: `python3 OMS_Suite_PM_Recap.py <PM JSON> "Vizzie" "OMS Vizzie" "<build>"`.
-- Vizzie's PM statuses are open, closed and parked; a BLOG names its module (the Vizzie module list in the PM JSON).
+- The PM (since 2026-12-08): one PM for Vizzie Web, Mezcla macOS and Mezcla iPadOS, the Suite management record, `OMS#Suite#MGMT#<date>#<epoch>` (`.json` and `.zip`, console `OMS#Suite#MGMT#Console#<date>#<epoch>.html`), filed in `Suite/#Management/`, kept by the Dev Partner. Every change goes through `python3 OMS_Suite_MGMT_rebuild.py <in.json>`, which validates and writes a new file; the console: `python3 OMS_Suite_Console.py <json>` (the shared generator, `Suite/#Standards/Console/`). Vizzie Web's BLOGs carry product APP-0004. The Vizzie PM bundles before it (to `OMS_Vizzie_PM_JSON_20261207_1796645273`) are frozen; their BLOG numbers live on as each BLOG's `old_id`.
+- PM statuses, Kanban: To Do, Doing, Review (the product owner's check), Done (only the product owner marks it), Parked; BIC is the doer, CL or WS; a BLOG names its module (the module list in the PM) and its apps (product).
 - The release deliverables are A to F, Y, Z and the app HTML, in `V#.#.#_Deliverables/`, mirrored to the Pub: the app as `index.html`, the rest in `docs/`. F is `_F_Blueprints.html` (the source) and `_F_Blueprints.pdf` (printed from it, 1600 × 1040 px), revised every full build, a PNG per sheet for review.
 - The Pub (`V#.#.#_Pub/`) holds `.git`, `CNAME`, `.nojekyll`, `README.md`, `index.html`, `docs/` and `yodega/`. A roll never writes to `yodega/`. The product owner commits and pushes from the Pub; Claude stages and gives the command.
 - Release docs follow Vizzie's format and sections; E names its F sheets in each section's first line.

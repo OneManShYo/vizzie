@@ -1,15 +1,53 @@
-# OMS Vizzie app [Beta V1.8.0] Complete Changelog
+# OMS Vizzie app [Beta V1.9.0] Complete Changelog
 
-**Run date:** 2026-12-06  
-**Current Unix Epoch:** 1796594169  
+**Run date:** 2026-12-12  
+**Current Unix Epoch:** 1797067908  
 **Document purpose:** The readable version of the PM backlog: the BLOGs each release packaged, grouped by release, newest first, with the builds that carried them.  
-**Filename:** OMS_Vizzie_Beta_V1_8_0_B_Complete_Changelog.md  
+**Filename:** OMS_Vizzie_Beta_V1_9_0_B_Complete_Changelog.md  
 
 ## About this document
 
-Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.9.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
 
 Versions are major.minor.iteration; a full package rolls the minor, and the iteration line before it becomes that release's iterations. Letters are revisions of the same piece of work.
+
+---
+
+## V1.9.0
+
+Packages the V1.8 iteration line (V1.8.01a to V1.8.16e). Baseline V1.8.16e. Pocket Rave becomes PLAY in modules at phone width, standard PLAY takes the same five-module system, every panel uses the knob modules, the LIBRARY's MUSIC and VISUALS become filters, and authoring starts from a parent template with two defaults.
+
+- **Pocket Rave (phone width)**
+  - **Module lines and header icons** (BLOG0474 · V1.8.01a to 01g, 06a, 06b, 07a to 07d, 08a, 08b): VISUAL, MUSIC, LIBRARY and MUSIC UNDERSTANDING each in a module line, section titles as icons, the LIBRARY's controls in its header, the MUSIC UNDERSTANDING chips as coloured bars, PLAY, CUE and LOOP as symbols, one tight spacing set; a tap on a header's pipe or icon hides or shows its module (MUSIC UNDERSTANDING expands up instead).
+  - **Panels in the LIBRARY's place** (BLOG0475 · V1.8.02a, 02b, 03a, 04a, 05a): SELECTA, EQ, FX and settings open in the LIBRARY's place and width, as tall as their content; settings grow down over what is below when taller.
+  - **A pinch is the header tap** (BLOG0477 · V1.8.09a, 09b): a pinch out opens the Canvas view under the ONEMANSHYO header, a pinch in goes back; nothing covers the header; the Canvas view is the same by either path.
+  - **GLOBAL on top** (BLOG0485 · V1.8.12a): GLOBAL's row above VISUAL; the status line leaves the footer; instrument lanes at half height.
+  - **HELP tab** (BLOG0486 · V1.8.12b): PLAY, HELP, ABOUT, LEARN; HELP's two columns stacked.
+  - **Panels and MUSIC UNDERSTANDING** (BLOG0490 · V1.8.14b; BLOG0491 · V1.8.14c): expanding MUSIC UNDERSTANDING closes an open panel; its expand stays on the screen with MUSIC and the LIBRARY open.
+  - **One glide** (BLOG0478 · V1.8.15d): every panel and collapse moves with MUSIC UNDERSTANDING's slide (height, 0.26 s).
+  - **Compact by width only** (BLOG0781 · V1.8.15e): a short, wide window keeps the full app; only a portrait window switches to Pocket Rave.
+- **Standard PLAY**
+  - **Five modules** (BLOG0483 · V1.8.11a, 11b, 11d, 11e): GLOBAL, MUSIC, VISUALS, LIBRARY and MUSIC UNDERSTANDING in module lines; section titles as icons; panel headers carry a section label, not a button copy.
+  - **Audio first** (BLOG0484 · V1.8.11c): AUDIO before VISUAL in EQ and settings; EQ and FX show an audio dot and a visual dot on their buttons.
+  - **Knob modules** (BLOG0487 · V1.8.13a, 13c): SELECTA, EQ, FX and settings use one knob module (knob and value chip, one readout in the header), at most six a row, sized from the panel's width.
+  - **Reset on touch** (BLOG0488 · V1.8.13b): press and hold EQ, FX, the gear or SELECTA for a Reset menu; SELECTA's button shows two dots when changed.
+  - **VISUALS header** (BLOG0492 · V1.8.14d, 14e): SHOUT OUT and the banner are its first two buttons, on both surfaces; Code shows "</>", Pop Out its corner arrow.
+  - **SHOUT OUT lines scroll together** (V1.8.16a): when either credit line is too wide, both scroll right to left together and pause off screen; no jerk at the loop.
+- **LIBRARY**
+  - **Touch drag** (BLOG0489 · V1.8.14a): a held row reorders and drops onto or into the QUEUE on touch; the drop line is straight.
+  - **The list fills its module** (BLOG0782 · V1.8.15f): no gap under the list.
+  - **MUSIC and VISUALS are filters** (BLOG0783 · V1.8.15g to 15j): ALL removed; MUSIC and VISUALS filter whatever list shows (the LIBRARY, a set, the QUEUE), nothing lit means everything; X clears everything; SETS is a toggle.
+  - **Selection keys and remove only** (BLOG0784 · V1.8.15k to 15m): Shift+arrow extends the selection, Cmd-A selects every row; the row menu offers Remove music only and Remove music and paired visual (visuals likewise).
+  - **CLEAR resets the shader** (BLOG0790 · V1.8.16b): CLEAR puts PLAY's shader back to the default with Chippy and the default art.
+- **MUSIC UNDERSTANDING**
+  - **Typed zoom** (BLOG0787 · V1.8.16e): double-click the piano roll's zoom field and type a %; Enter sets it, Escape keeps the zoom.
+- **AUTHORING**
+  - **Parent template, two defaults** (BLOG0785 · V1.8.16c, 16d): one parent template (harness, camera, grid, overlay) with DEFAULT STAGE (BoxBot Squint, back wall and floor, for scenes) and DEFAULT CUBE (an SDF cube in Blender's default greys, for assets), chosen in a TEMPLATE section.
+  - **Shader build race** (BLOG0786 · V1.8.16e): when two shader builds overlap, the newest wins; found in the Lab.
+- **Fixes**
+  - **PLAY / PAUSE click** (BLOG0476 · V1.8.08c): a mouse click anywhere on the button plays or pauses (the word is written only when it changes).
+- **Code**
+  - **One design system** (BLOG0482 · V1.8.10a, 15a to 15c): tokens on :root for lines, corners, padding and gaps; one placer for moved parts in place of eight; retired Pocket Rave parts removed. No visible change.
 
 ---
 

@@ -1,13 +1,30 @@
-# OMS Vizzie app [Beta V1.8.0] Release Notes
+# OMS Vizzie app [Beta V1.9.0] Release Notes
 
-**Run date:** 2026-12-06  
-**Current Unix Epoch:** 1796594169  
+**Run date:** 2026-12-12  
+**Current Unix Epoch:** 1797067908  
 **Document purpose:** User enhancements since V0.2.18c, newest first.  
-**Filename:** OMS_Vizzie_Beta_V1_8_0_D_Release_Notes.md  
+**Filename:** OMS_Vizzie_Beta_V1_9_0_D_Release_Notes.md  
 
 ## About this document
 
-Vizzie Beta V1.8.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+Vizzie Beta V1.9.0. License: GPL-3.0 (software); embedded assets, see the ABOUT menu.
+
+---
+
+## V1.9.0
+
+- **Pocket Rave is PLAY in modules.** On a phone, VISUAL, MUSIC, LIBRARY and MUSIC UNDERSTANDING each sit in their own box, with GLOBAL on top. Tap a section's icon to fold it away and tap again to bring it back.
+- **Every panel fits.** SELECTA, EQ, FX and settings open where the LIBRARY is, on a phone and on a computer, with the same small knobs and one readout. Hold a panel's button to reset it.
+- **Pinch works like the header tap.** Pinch out to fill the frame with the picture, pinch in to come back. The ONEMANSHYO header always stays.
+- **The full app keeps its shape.** PLAY on a computer is now five clear sections: GLOBAL, MUSIC, VISUALS, LIBRARY and MUSIC UNDERSTANDING. A short, wide window keeps the full app.
+- **MUSIC and VISUALS are filters.** In any list (the LIBRARY, a set, the QUEUE), tap MUSIC or VISUALS to show only that; tap again for everything. X clears the list. SETS opens and closes your sets.
+- **Pick and remove faster.** Shift+arrow extends a selection and Cmd-A picks every row. Remove music only, or music with its paired visual, from the row menu.
+- **Drag on touch.** Press and hold a row to move it or drop it into the QUEUE.
+- **CLEAR starts fresh,** with the default visual back on the stage.
+- **SHOUT OUT credits scroll together,** right to left, and pause before they come round again.
+- **Zoom to any %.** Double-click the piano roll's zoom and type the % you want.
+- **Two ways to start authoring:** DEFAULT STAGE for a scene and DEFAULT CUBE for an asset.
+- PLAY and PAUSE answer a click anywhere on the button. Panels and folds glide.
 
 ---
 
